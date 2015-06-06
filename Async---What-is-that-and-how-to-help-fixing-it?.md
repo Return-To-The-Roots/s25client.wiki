@@ -25,15 +25,16 @@ add more code to backtrack source
 
 ## Example of finding cause for Async https://github.com/Return-To-The-Roots/s25client/issues/6
 
-The following gives an impression of how to find an async. Of course there are many ways and each case may need some special steps, but this might help as a starting point.
+The following gives an impression of how to find an async. Of course there are many ways and each case may need some special steps, but this might help as a starting point. It general it might be easier/more convenient to use a debugger like gdb or the Visual Studio debugger. 
 
 ### Reproduce situation
 
-I started two instances of the game running on Windows 7 x64 and hosted the savegame and joined with the other client. As it was claimed that the game went async after 30-90 seconds I waited a couple of minutes, but nothing happened. Next I tried to recreate the situation better by using a Linux (inside a VM) and a Windows client. Without interaction the game went async several thousand gameframes after loading the samegame. Reproducible - that is important.
+I started two instances of the game running on Windows 7 x64, hosted the savegame and joined with the other client. As it was claimed that the game went async after 30-90 seconds I waited a couple of minutes, but nothing happened. Next I tried to recreate the situation better by using a Linux (inside a VM) and a Windows client. Without interaction the game went async several thousand gameframes after loading the samegame. Reproducible - that is important for the following steps.
 
 ### Using the async log 
 
-For the next step I looked at the created asynclogs. They all showed the same lines in the beginning, with the same IDs:
+For the next step I looked at the created asynclogs. That log contains calls and results to the pseudorandom generator used by the game. Each clients seeds the pseudorandom generator with the same seed, so it should always return the same 'random' number for each client. All differences are programming bugs. The log begins with the last call that was the same for two clients.  
+All the logfiles I created loading the savegame several times showed the same lines in the beginning, with the same IDs:
 
 ```
 [I]: 14807:R(6)=0,z=1977 | /home/user/s25client/src/noAnimal.cpp Z: 270|id=1193327
@@ -41,14 +42,14 @@ For the next step I looked at the created asynclogs. They all showed the same li
 [C]: 14808:R(2)=0,z=4992 | ..\..\src\RoadSegment.cpp Z: 323|id=765938
 ```
 
-The line starting with [i] represent the last identical call to the pseudorandom generator. The second and third line are showing the difference between two clients: The host [S] called the random generator from line 323 of file RoadSegment.cpp with an object with the object ID 765424 while the client [C] called the same method, but for a different object ID.
-In short: At some point in the game the server used a road A, while the client used road B.
+The line starting with [I] represents the last identical call to the pseudorandom generator. The second and third line are showing the difference between two clients: The host [S] called the random generator from line 323 of file RoadSegment.cpp with an object with the object ID 765424 while the client [C] called the same method, but for a different object ID (765938).
+In short: At some point in the game the host used a road A, while the client used road B.
 
-### Tracking the issue through the code
+### Tracking the Problem through the Code
 
 #### Start: The Road Segment
 
-To further track down the issue, I added looked at the RoadSegment.cpp. Line 323 lies within in the RoadSegment::AddWareJob method, which is called when a ware arrives at a flag that needs to be transported by a carrier. The random call in this method is used to decide whether a donkey or the human carrier should be used to carry the ware (Yeah, you just could prefer one of them without pseudorandom, but that's not the issue here). But why are there two different road segments used?
+To further track down the issue, I added looked at the RoadSegment.cpp. Line 323 lies within in the RoadSegment::AddWareJob method, which is called when a ware arrives at a flag and needs to be transported by a carrier. The random call in this method is used to decide whether a donkey or the human carrier should be used to carry the ware (Yeah, you just could prefer one of them without pseudorandom, but that's not the issue here). But why are there two different road segments used?
 
 I added some debug code to output the location of the road segments:
 
@@ -67,7 +68,7 @@ It turns out that the two road segments are in fact next to each other. In the n
 
 #### Next: The Flag and the Bread
 
-With the location from the previous output known I added another debug output, this time in noFlag.cpp to the noFlag::AddWare method. This method is called when a carrier (or anyone else) drops a ware at a flag.
+With the location known from the previous output I added another debug output, this time in noFlag.cpp to the noFlag::AddWare method. This method is called when a carrier (or anyone else) drops a ware at a flag.
 
 ```C++
 if (x == 60 && y == 117)
@@ -79,7 +80,7 @@ if (x == 60 && y == 117)
 }
 ```
 
-In the next run I was able to see the object ID of the 'evil' bread (acutally I saw two IDs, so I tracked both). Probably the target location of the bread was already determined after the creation of the bread. With that in mind I added another output to the constructor of a ware in Ware.cpp to find out when & where the bread was created:
+In the next run I was able to see the object ID of the 'evil' bread (actually I saw two IDs, so I tracked both). Probably the target location of the bread was already determined after the creation of the bread. With that in mind I added another output to the constructor of a ware in Ware.cpp to find out when & where the bread was created:
 
 ```C++
 if (obj_id == 1615239 || obj_id == 1619488)
@@ -106,7 +107,7 @@ bool operator<(const ClientForWare b) const
 }
 ```
 
-This is bad. If estimate (distance) and points (need for ware) are the same for two buildings the outcome is decided by the order of calls. And this order can be different for different implementations of a sorting algorithm. So I added a tiebraker based on the location of the buildings, which can never be located at the same absolute position.
+This is bad. If `estimate` (distance) and `points` (need for ware) are the same for two buildings the outcome is decided by the order of calls. And this order can be different for different implementations of a sorting algorithm. So I added a tiebreaker based on the location of the buildings, which can never be located at the same absolute position.
 
 ```C++
 bool operator<(const ClientForWare b) const
