@@ -63,6 +63,8 @@ if (this->obj_id == 765424 || this->obj_id == 765938)
 
 It turns out that the two road segments are in fact next to each other. In the next run I observed the two roadsegments in both clients and was able to see the problem visually: In one client a bread took the one road and in the other client the other road. Why?
 
+![](http://picload.org/image/iowpcpg/asyncbread.png)
+
 #### Next: The Flag and the Bread
 
 With the location from the previous output known I added another debug output, this time in noFlag.cpp to the noFlag::AddWare method. This method is called when a carrier (or anyone else) drops a ware at a flag.
