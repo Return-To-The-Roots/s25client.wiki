@@ -4,11 +4,11 @@
 
 ## What is that?
 
-In order to understand what an _Async_ is and why it poses a problem for the game you have to understand how the game works: Each player runs the simultation of the game at their local computer and makes inputs like building a road or attack another player. If you play alone, everything is fine, but if you play with other players their computers also have to know that, for example, you build a road on your computer. As it would be too much data to transfer if the whole state of the game would be constantly transmitted, only the given commands are exchanged between each client. Everything else can be computed from these inputs. This only works if each client obtains the same result for the same inputs. Due to programming errors this might not be the case. This means that two players see different results of the same action. For example, one player attacks another (this command is transmitted), but the attacked player's computer .....
+In order to understand what an _Async_ is and why it poses a problem for the game you have to understand how the game works: Each player runs the simultation of the game at their local computer and makes inputs like building a road or attack another player. If you play alone, everything is fine, but if you play with other players their computers also have to know that, for example, you build a road on your computer. As it would be too much data to transfer if the whole state of the game would be constantly transmitted, only the given commands are exchanged between each client. Everything else can be computed from these inputs. This only works if each client obtains the same result for the same inputs. Due to programming errors this might not be the case. This means that two players see different results of the same action. For example, one player attacks another (this command is transmitted), but the attacked player's computer ..... TODO
 
 ## How to help fixing it?
 
-If you encounter an async state in the game you will be immeadiatly notified and the game is stopped. The hosting player will 
+If you encounter an async state in the game you will be immeadiatly notified and the game is stopped. The hosting player will TODO
 
 * async logs+savegame
 * try to reproduce with minimal (better: no) interaction required
@@ -25,16 +25,16 @@ add more code to backtrack source
 
 ## Example of finding cause for Async https://github.com/Return-To-The-Roots/s25client/issues/6
 
-The following gives an impression of how to find an async. Of course there are many ways and each case may need some special steps, but this might help as a starting point. It general it might be easier/more convenient to use a debugger like gdb or the Visual Studio debugger. 
+The following gives an impression of how to find an async. Of course there are many ways and each case may need some special steps, but this might help as a starting point. It general it may be easier/more convenient to use a debugger like gdb or the Visual Studio debugger. 
 
 ### Reproduce situation
 
-I started two instances of the game running on Windows 7 x64, hosted the savegame and joined with the other client. As it was claimed that the game went async after 30-90 seconds I waited a couple of minutes, but nothing happened. Next I tried to recreate the situation better by using a Linux (inside a VM) and a Windows client. Without interaction the game went async several thousand gameframes after loading the samegame. Reproducible - that is important for the following steps.
+I started two instances of the game running on Windows 7 x64, hosted the savegame and joined with the other client. As it was claimed that the game went async after 30-90 seconds I waited a couple of minutes, but nothing happened. Next I tried to recreate the situation better by using a Linux (inside a VM) and a Windows client. Without interaction the game went async several thousand gameframes after loading the savegame. Reproducible - that is important for the following steps.
 
 ### Using the async log 
 
-For the next step I looked at the created asynclogs. That log contains calls and results to the pseudorandom generator used by the game. Each clients seeds the pseudorandom generator with the same seed, so it should always return the same 'random' number for each client. All differences are programming bugs. The log begins with the last call that was the same for two clients.  
-All the logfiles I created loading the savegame several times showed the same lines in the beginning, with the same IDs:
+For the next step I looked at the created asynclogs. That log contains calls and results to the pseudorandom generator used by the game. Each clients seeds the pseudorandom generator with the same seed, so it should always return the same 'random' number for each client. All differences are programming bugs. The log begins with the last call that was the identical for two clients.  
+All the logfiles I created by loading the savegame several times showed the same lines in the beginning, with the same IDs:
 
 ```
 [I]: 14807:R(6)=0,z=1977 | /home/user/s25client/src/noAnimal.cpp Z: 270|id=1193327
@@ -49,7 +49,7 @@ In short: At some point in the game the host used a road A, while the client use
 
 #### Start: The Road Segment
 
-To further track down the issue, I added looked at the RoadSegment.cpp. Line 323 lies within in the RoadSegment::AddWareJob method, which is called when a ware arrives at a flag and needs to be transported by a carrier. The random call in this method is used to decide whether a donkey or the human carrier should be used to carry the ware (Yeah, you just could prefer one of them without pseudorandom, but that's not the issue here). But why are there two different road segments used?
+To further track down the issue, I looked at the RoadSegment.cpp. Line 323 lies within in the RoadSegment::AddWareJob method, which is called when a ware arrives at a flag and needs to be transported by a carrier. The random call in this method is used to decide whether a donkey or the human carrier should be used to carry the ware (Yeah, you just could prefer one of them without pseudorandom, but that's not the issue here). But why are there two different road segments used?
 
 I added some debug code to output the location of the road segments:
 
