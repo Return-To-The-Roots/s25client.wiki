@@ -47,117 +47,100 @@ If you enable this addon, you can debug some AI functions, like current jobs the
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
 
 ## Adjust military strength
-PH
+PH  
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
-
 
 ## Change defender bahavior
-PH
+PH  
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
-
 
 ## Change gold deposits
-PH
+PH  
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
-
 
 ##Change metalworks behavior on zero
-PH
+PH  
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
 
-
 ##Change the visibility of your ingame statistics
-PH
+PH  
+[Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
 
 ##Custom build sequence
-PH
+PH  
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
 
 
 ##Disable Demolition of military buildings
-PH
+PH  
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
 
 
 ##Disable coins by default
-PH
+PH  
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
 
 ##Enable battlefield promotions
-PH
+PH  
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
-
 
 ##Enable charburner
-PH
+PH  
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
-
 
 ##Exhaustible Wells
-PH
+PH  
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
-
 
 ##Half cost recruits
-PH
+PH  
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
-
 
 ##Improved Alliance
-PH
+PH  
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
-
 
 ##Inexhaustible Fish
-PH
+PH  
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
-
 
 ##Inexhaustible Granite Mines
-PH
+PH  
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
-
 
 ##Inexhaustible Mines
-PH
+PH  
 
 ##Limit count of catapults
-PH
+PH  
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
-
 
 ##Manual road enlargement
-PH
+PH  
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
-
 
 ##Military Aid
-PH
+PH  
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
-
 
 ##Military Control
-PH
+PH  
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
-
 
 ##More trees spawn animals
-PH
+PH  
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
-
 
 ##Race specific catapult graphics
-PH
+PH  
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
-
 
 ##Refund materials when building is destroyed
-PH
+PH  
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
 
-
 ##Refund materials when emergeny program is active
-PH
+PH  
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
 
 
@@ -186,31 +169,25 @@ https://www.youtube.com/watch?v=JkAgb014ofM&list=PL82B9F4A89D1EFFFC&index=14
 
 
 ##Set duration fires burn
-PH
+PH  
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
-
 
 ##Set max rank
-PH
+PH  
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
-
 
 ##Set maximum waterway length
-PH
+PH  
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
-
 
 ##Set ship speed
-PH
+PH  
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
-
 
 ##Tool ordering
-PH
+PH  
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
-
 
 ##Trade
-PH
+PH  
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
-
