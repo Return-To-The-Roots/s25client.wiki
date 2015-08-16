@@ -1,5 +1,5 @@
 #Content
-[Ai Debugging Window](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#ai-debugging-window)  
+[AI Debugging Window](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#ai-debugging-window)  
 [Adjust military strength](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#adjust-military-strength)  
 [Change defender bahavior](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#change-defender-bahavior)  
 [Change gold deposits](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#change-gold-deposits)  
@@ -16,8 +16,8 @@
 [Inexhaustible Fish](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#inexhaustible-fish)  
 [Inexhaustible Granite Mines](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#inexhaustible-granite-mines)  
 [Inexhaustible Mines](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#inexhaustible-mines)  
-[Limit count of catapults](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#limit-count-of-catapults) 
-[Manual road enlargement](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#manual-road-enlargement)  
+[Limit count of catapults](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#limit-count-of-catapults)  
+[Manual road enlargement](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#manual-road-enlargement)    
 [Military Aid](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#military-aid)  
 [Military Control](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#military-control)  
 [More trees spawn animals](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#more-trees-spawn-animals)  
