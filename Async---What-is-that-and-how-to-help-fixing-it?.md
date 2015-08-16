@@ -23,7 +23,7 @@ If you encounter an async state in the game you will be immeadiatly notified and
 * load game, reproduce async
 add more code to backtrack source
 
-## Example of finding cause for Async https://github.com/Return-To-The-Roots/s25client/issues/6
+## Example of finding cause for Async #6
 
 The following gives an impression of how to find an async. Of course there are many ways and each case may need some special steps, but this might help as a starting point. It general it may be easier/more convenient to use a debugger like gdb or the Visual Studio debugger. 
 
