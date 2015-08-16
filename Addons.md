@@ -44,77 +44,122 @@ Enable AI Debugging Window
 **Description**  
 If you enable this addon, you can debug some AI functions, like current jobs the AI creates. This also allows you to check mountain resources.
 
+[Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
+
 ## Adjust military strength
 PH
+[Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
+
 
 ## Change defender bahavior
 PH
+[Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
+
 
 ## Change gold deposits
 PH
+[Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
+
 
 ##Change metalworks behavior on zero
 PH
+[Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
+
 
 ##Change the visibility of your ingame statistics
 PH
 
 ##Custom build sequence
 PH
+[Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
+
 
 ##Disable Demolition of military buildings
 PH
+[Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
+
 
 ##Disable coins by default
 PH
+[Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
 
 ##Enable battlefield promotions
 PH
+[Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
+
 
 ##Enable charburner
 PH
+[Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
+
 
 ##Exhaustible Wells
 PH
+[Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
+
 
 ##Half cost recruits
 PH
+[Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
+
 
 ##Improved Alliance
 PH
+[Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
+
 
 ##Inexhaustible Fish
 PH
+[Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
+
 
 ##Inexhaustible Granite Mines
 PH
+[Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
+
 
 ##Inexhaustible Mines
 PH
 
 ##Limit count of catapults
 PH
+[Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
+
 
 ##Manual road enlargement
 PH
+[Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
+
 
 ##Military Aid
 PH
+[Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
+
 
 ##Military Control
 PH
+[Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
+
 
 ##More trees spawn animals
 PH
+[Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
+
 
 ##Race specific catapult graphics
 PH
+[Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
+
 
 ##Refund materials when building is destroyed
 PH
+[Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
+
 
 ##Refund materials when emergeny program is active
 PH
+[Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
+
 
 ##Sea attack settings
 **Options**
@@ -137,21 +182,35 @@ To attack an enemy building or harbor, you have to spot it first, either by look
 There is a video, that describes seafights:  
 https://www.youtube.com/watch?v=JkAgb014ofM&list=PL82B9F4A89D1EFFFC&index=14
 
+[Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
+
 
 ##Set duration fires burn
 PH
+[Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
+
 
 ##Set max rank
 PH
+[Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
+
 
 ##Set maximum waterway length
 PH
+[Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
+
 
 ##Set ship speed
 PH
+[Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
+
 
 ##Tool ordering
 PH
+[Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
+
 
 ##Trade
 PH
+[Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
+
