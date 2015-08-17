@@ -1,5 +1,18 @@
 # Welcome to the s25client wiki!
-###Content:  
-[Asyncs](https://github.com/Return-To-The-Roots/s25client/wiki/Async---What-is-that-and-how-to-help-fixing-it%3F)  
+##Content:  
+###Guides:  
+[How to install](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-install-RttR)  
+  
+###Additions:  
 [Addons](https://github.com/Return-To-The-Roots/s25client/wiki/Addons)  
+[Changed mechanics](https://github.com/Return-To-The-Roots/s25client/wiki/Mechanic-changes)  
+
+###Documentation:  
 [Map File Format](https://github.com/Return-To-The-Roots/s25client/wiki/Map-File-Format#map-file-format)  
+   
+###Bugs:  
+[Asyncs](https://github.com/Return-To-The-Roots/s25client/wiki/Async---What-is-that-and-how-to-help-fixing-it%3F) 
+
+###Mapping:  
+[Map Editor](https://github.com/Return-To-The-Roots/s25client/wiki/Map-Editor)  
+[Lua Scripting](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting)  
