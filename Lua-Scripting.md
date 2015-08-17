@@ -257,3 +257,15 @@ orders ai to build buildingtype at the given x,y location (ai will usually retry
   
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#content)  
   
+## Videos:  
+[1 - Quickstart](https://www.youtube.com/watch?v=Oc7gDT2zK0A&list=PLRJTCO4nl4r8AFwfmHlAQSUlpF6CUP0Ca&index=1)  
+[2 - Functions](https://www.youtube.com/watch?v=fUlJ2ax9rhU&index=2&list=PLRJTCO4nl4r8AFwfmHlAQSUlpF6CUP0Ca)  
+[3 - Sending a message](https://www.youtube.com/watch?v=mUSvPdk9ecI&list=PLRJTCO4nl4r8AFwfmHlAQSUlpF6CUP0Ca&index=3)  
+[4 - Enable or Disable Buildings](https://www.youtube.com/watch?v=SFv0TqE5NWo&index=4&list=PLRJTCO4nl4r8AFwfmHlAQSUlpF6CUP0Ca)  
+[5 - Counting and adding wares or people](https://www.youtube.com/watch?v=TJo8pGvfFY8&index=5&list=PLRJTCO4nl4r8AFwfmHlAQSUlpF6CUP0Ca)  
+[6 - Custom objects](https://www.youtube.com/watch?v=Rj1iYdSP6yY&list=PLRJTCO4nl4r8AFwfmHlAQSUlpF6CUP0Ca&index=6)  
+[Custom animated Objects](https://www.youtube.com/watch?v=7JSHuJ36Jtk&list=PLRJTCO4nl4r8AFwfmHlAQSUlpF6CUP0Ca&index=7)  
+[Neutral Tribes Tests](https://www.youtube.com/watch?v=TE9_To1Bl0I)  
+  
+[Back](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#content)  
+  
