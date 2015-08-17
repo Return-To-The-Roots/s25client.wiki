@@ -6,6 +6,7 @@
 [BLD_*](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#bld_)  
 [JOB_*](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#job_)  
 [Example](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#example)  
+[Videos](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#videos)  
 
 ## Information:  
 LUA scripts are loaded from pathtomap.lua for a map at pathtomap.swd. The game will look for a file ending in '.lua' instead of '.swd'. Please be aware that case matters for some operating systems. The file will be sent to all clients, overwriting files in the user's own rttr MAPS directory.  
