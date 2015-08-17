@@ -1,4 +1,4 @@
-# Welcome to the s25client wiki!
+# Welcome to the Return To The Roots wiki!
 ##Content:  
 ###Guides:  
 [How to install](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-install-RttR)  
