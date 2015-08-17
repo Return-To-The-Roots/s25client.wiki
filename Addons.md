@@ -163,7 +163,7 @@ To attack an enemy building or harbor, you have to spot it first, either by look
 
 **External Links**  
 There is a video, that describes seafights:  
-https://www.youtube.com/watch?v=JkAgb014ofM&list=PL82B9F4A89D1EFFFC&index=14
+[RttR Basics - 14 Seafights](https://www.youtube.com/watch?v=JkAgb014ofM&list=PL82B9F4A89D1EFFFC&index=14)  
 
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
 
