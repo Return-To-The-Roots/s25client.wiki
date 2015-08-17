@@ -1,9 +1,16 @@
-# Content:
-
-
+# Content:  
+[Information](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#information)  
+[Events](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#events)  
+[Functions](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#functions)  
+[GD_*](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#gd_)  
+[BLD_*](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#bld_)  
+[JOB_*](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#job_)  
+[Example](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#example)  
 
 ## Information:  
 LUA scripts are loaded from pathtomap.lua for a map at pathtomap.swd. The game will look for a file ending in '.lua' instead of '.swd'. Please be aware that case matters for some operating systems. The file will be sent to all clients, overwriting files in the user's own rttr MAPS directory.  
+  
+[Back](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#content)  
   
 ## Events:  
 **onStart()**  
@@ -20,6 +27,8 @@ Gets called every game frame.
 
 **onResourceFound(player_id, x, y, type, quantity)**  
 Given resource (0=iron, 1=gold, 2=coal, 3=granite, 4=water) was found at x,y.  
+  
+[Back](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#content)  
   
 ## Functions:
 **rttr.AddWares(player, type, amount, ...)**  
@@ -89,6 +98,8 @@ rttr.MissionStatement(0, "Diary", "Forth day\n\n\nThere are ", rttr.GetBuildingC
 **rttr.AIConstructionOrder(player,x,y,buildingtype)**  
 orders ai to build buildingtype at the given x,y location (ai will usually retry at a nearby location if the location is bad)  
   
+[Back](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#content)  
+  
 ## GD_*:  
 0 = GD_BEER  
 1 = GD_TONGS  
@@ -126,6 +137,8 @@ orders ai to build buildingtype at the given x,y location (ai will usually retry
 33 = GD_HAM  
 34 = GD_SHIELDJAPANESE  
 35 = GD_NOTHING  
+  
+[Back](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#content)  
   
 ## BLD_*:  
 0 = BLD_HEADQUARTERS  
@@ -170,6 +183,8 @@ orders ai to build buildingtype at the given x,y location (ai will usually retry
 39 = BLD_HARBORBUILDING  
 40 = BLD_NOTHING  
   
+[Back](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#content)  
+  
 ## JOB_*:  
 0 = JOB_HELPER            
 1 = JOB_WOODCUTTER        
@@ -205,6 +220,8 @@ orders ai to build buildingtype at the given x,y location (ai will usually retry
 31 = JOB_CHARBURNER        
 32 = JOB_NOTHING   
   
+[Back](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#content)  
+  
 ##Example:
     -- start callback, called after everything is set up  
     function onStart()  
@@ -237,3 +254,6 @@ orders ai to build buildingtype at the given x,y location (ai will usually retry
 
     -- restrictions for player 0
     rttr.SetRestrictedArea(0, 0,42, 255,42, 255,255, 0,255)
+  
+[Back](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#content)  
+  
