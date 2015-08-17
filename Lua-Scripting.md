@@ -87,4 +87,153 @@ Send mission statement to player:
 rttr.MissionStatement(0, "Diary", "Forth day\n\n\nThere are ", rttr.GetBuildingCount(0, BLD_WELL), " wells now.")
 
 **rttr.AIConstructionOrder(player,x,y,buildingtype)**  
-orders ai to build buildingtype at the given x,y location (ai will usually retry at a nearby location if the location is bad)
+orders ai to build buildingtype at the given x,y location (ai will usually retry at a nearby location if the location is bad)  
+  
+## GD_*:  
+0 = GD_BEER  
+1 = GD_TONGS  
+2 = GD_HAMMER   
+3 = GD_AXE  
+4 = GD_SAW  
+5 = GD_PICKAXE  
+6 = GD_SHOVEL  
+7 = GD_CRUCIBLE  
+8 = GD_RODANDLINE  
+9 = GD_SCYTHE  
+10 = GD_WATEREMPTY  
+11 = GD_WATER  
+12 = GD_CLEAVER  
+13 = GD_ROLLINGPIN  
+14 = GD_BOW  
+15 = GD_BOAT  
+16 = GD_SWORD  
+17 = GD_IRON  
+18 = GD_FLOUR  
+19 = GD_FISH  
+20 = GD_BREAD  
+21 = GD_SHIELDROMANS  
+22 = GD_WOOD  
+23 = GD_BOARDS  
+24 = GD_STONES  
+25 = GD_SHIELDVIKINGS  
+26 = GD_SHIELDAFRICANS  
+27 = GD_GRAIN  
+28 = GD_COINS  
+29 = GD_GOLD  
+30 = GD_IRONORE  
+31 = GD_COAL  
+32 = GD_MEAT  
+33 = GD_HAM  
+34 = GD_SHIELDJAPANESE  
+35 = GD_NOTHING  
+  
+## BLD_*:  
+0 = BLD_HEADQUARTERS  
+1 = BLD_BARRACKS       
+2 = BLD_GUARDHOUSE    
+3 = BLD_NOTHING2       
+4 = BLD_WATCHTOWER     
+5 = BLD_NOTHING3       
+6 = BLD_NOTHING4       
+7 = BLD_NOTHING5       
+8 = BLD_NOTHING6       
+9 = BLD_FORTRESS       
+10 = BLD_GRANITEMINE     
+11 = BLD_COALMINE       
+12 = BLD_IRONMINE       
+13 = BLD_GOLDMINE       
+14 = BLD_LOOKOUTTOWER    
+15 = BLD_NOTHING7       
+16 = BLD_CATAPULT      
+17 = BLD_WOODCUTTER     
+18 = BLD_FISHERY        
+19 = BLD_QUARRY         
+20 = BLD_FORESTER       
+21 = BLD_SLAUGHTERHOUSE  
+22 = BLD_HUNTER         
+23 = BLD_BREWERY        
+24 = BLD_ARMORY         
+25 = BLD_METALWORKS    
+26 = BLD_IRONSMELTER   
+27 = BLD_CHARBURNER     
+28 = BLD_PIGFARM        
+29 = BLD_STOREHOUSE     
+30 = BLD_NOTHING9       
+31 = BLD_MILL           
+32 = BLD_BAKERY         
+33 = BLD_SAWMILL       
+34 = BLD_MINT          
+35 = BLD_WELL           
+36 = BLD_SHIPYARD      
+37 = BLD_FARM          
+38 = BLD_DONKEYBREEDER  
+39 = BLD_HARBORBUILDING  
+40 = BLD_NOTHING  
+  
+## JOB_*:  
+0 = JOB_HELPER            
+1 = JOB_WOODCUTTER        
+2 = JOB_FISHER            
+3 = JOB_FORESTER          
+4 = JOB_CARPENTER         
+5 = JOB_STONEMASON        
+6 = JOB_HUNTER            
+7 = JOB_FARMER            
+8 = JOB_MILLER            
+9 = JOB_BAKER             
+10 = JOB_BUTCHER           
+11 = JOB_MINER             
+12 = JOB_BREWER            
+13 = JOB_PIGBREEDER        
+14 = JOB_DONKEYBREEDER     
+15 = JOB_IRONFOUNDER       
+16 = JOB_MINTER            
+17 = JOB_METALWORKER       
+18 = JOB_ARMORER           
+19 = JOB_BUILDER           
+20 = JOB_PLANER            
+21 = JOB_PRIVATE           
+22 = JOB_PRIVATEFIRSTCLASS  
+23 = JOB_SERGEANT          
+24 = JOB_OFFICER           
+25 = JOB_GENERAL           
+26 = JOB_GEOLOGIST         
+27 = JOB_SHIPWRIGHT        
+28 = JOB_SCOUT             
+29 = JOB_PACKDONKEY        
+30 = JOB_BOATCARRIER       
+31 = JOB_CHARBURNER        
+32 = JOB_NOTHING   
+  
+##Example:
+    -- start callback, called after everything is set up  
+    function onStart()  
+        -- add 100 generals and 10 officers for player 0  
+        rttr.AddPeople(0, JOB_GENERAL, 100, JOB_OFFICER, 10)  
+    end  
+      
+    function onGameFrame(no)
+        -- every 100 gf...
+        if no % 100 == 0 then
+            -- for all players..
+            for player = 0, rttr.GetPlayerCount() - 1 do
+                rttr.Chat(0xFFFFFFFF, "[Player ", player, " @GF ", rttr.GetGF() , "] helpers: ", rttr.GetPeopleCount(player, JOB_HELPER), ", wells: ", rttr.GetBuildingCount(player, BLD_WELL), ", water: ", rttr.GetWareCount(player, GD_WATER))
+            end
+        end
+    end
+    
+    -- just output a message for now
+    function onOccupied(player, x, y)
+        rttr.Log("Point occupied: ", player, ": ", x, ",", y)
+    end
+    
+    -- just output a message for now
+    function onExplored(player, x, y)
+        rttr.Log("Point explored: ", player, ": ", x, ",", y)
+    end
+    
+    -- disable barracks (building 1) for player 0
+    rttr.DisableBuilding(0, BLD_BARRACKS)
+
+    -- restrictions for player 0
+    rttr.SetRestrictedArea(0, 0,42, 255,42, 255,255, 0,255)
