@@ -118,8 +118,10 @@ Meat. Just give grain and water and the pigs are happy.
 ![](http://settlers2.net/guide/castle/donkeybreeder.png)  
 Donkeys are the extra transport you often want to have. They double the rate of flag-to-flag transportation, being very important for your core routes. However on sea missions you may wish not to have any donkeys as the game appears to behave buggily when donkeys are available, transporting the donkeys from harbor to harbor.  
 ## Charburner (Charburner / Shovel)  
-  
-PH  
+![](http://picload.org/image/iwcgwwl/test.png)  
+The charburner works nearly like the farmer but instead of grain fields he builds some piles which he lits then. After a file the pile stops smoking and the charburner will get some coal by dismantling the pile.  
+**NOTE!** The charburner needs more space for a pile than the farmer for a field!  
+**NOTE!** The charburner is less effective than a mine (by given time and food amount)  
 ## Harbor  
 ![](http://settlers2.net/guide/castle/harbor.png)  
 Ships can only be loaded and unloaded in a harbor. Expeditions and exploration expeditions can also be prepared here.  
