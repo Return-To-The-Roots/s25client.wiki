@@ -1,20 +1,20 @@
 # Welcome to the Return To The Roots wiki!
-##Content:  
-###Guides:  
+##Content  
+###Guides  
 [How to install](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-install-RttR)  
 [Guide to buildings](https://github.com/Return-To-The-Roots/s25client/wiki/Guide-to-Buildings)  
 [Guide on jobs and tools](https://github.com/Return-To-The-Roots/s25client/wiki/Jobs-and-Tools)  
   
-###Additions:  
+###Additions  
 [Addons](https://github.com/Return-To-The-Roots/s25client/wiki/Addons)  
 [Changed mechanics](https://github.com/Return-To-The-Roots/s25client/wiki/Mechanic-changes)  
 
-###Documentation:  
+###Documentation  
 [Map File Format](https://github.com/Return-To-The-Roots/s25client/wiki/Map-File-Format#map-file-format)  
    
-###Bugs:  
+###Bugs  
 [Asyncs](https://github.com/Return-To-The-Roots/s25client/wiki/Async---What-is-that-and-how-to-help-fixing-it%3F) 
 
-###Mapping:  
+###Mapping  
 [Map Editor](https://github.com/Return-To-The-Roots/s25client/wiki/Map-Editor)  
 [Lua Scripting](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting)  
