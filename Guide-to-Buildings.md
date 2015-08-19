@@ -44,6 +44,7 @@ Most often a good place to have a well is as close to storehouse as possible, as
 ![](http://settlers2.net/guide/houses.png)  
 Medium sized buildings that fit in most open spaces.  
 ## Sawmill (Carpenter / Saw)  
+![](http://settlers2.net/guide/house/sawmill.png)  
 This building is one that you want to complete as quickly as possible. Three sawmills is a very good startup amount that will often make sure you always have enough boards available for building. Roughly ten woodcutters is enough to keep all three sawmills at full production. Remember you don’t need to build all ten woodcutters in one go and you can start building just two sawmills at first.  
 ## Slaughterhouse (Butcher / Cleaver)  
 ![](http://settlers2.net/guide/house/slaughterhouse.png)  
@@ -121,7 +122,8 @@ Donkeys are the extra transport you often want to have. They double the rate of 
 PH  
 ## Harbor  
 ![](http://settlers2.net/guide/castle/harbor.png)  
-PH  
+Ships can only be loaded and unloaded in a harbor. Expeditions and exploration expeditions can also be prepared here.  
+This building acts like a headquarters as it also pushs borders and has the ability to store a reserve and use soldiers for defense.
 ## Fortress (9 soldiers / Gold coin for upgrades)  
 ![](http://settlers2.net/guide/castle/fortress.png)  
 The mightiest of the might and hardest to conquer, fortress is the ultimate structure in which to train your soldiers. For this reason it is also the most construction materials consuming and longest building structure in the game. Gold coins are hardly wasted in a fortress as at best four soldiers upgrade with just one coin! A perfectionist can make optimal usage of a fortress and after few initial coins will always gain the best upgrade value for each gold coin.  
