@@ -1,3 +1,2 @@
 # Map File Format  
-Please refer the following page:  
-[SettersII.net](http://settlers2.net/documentation/world-map-file-format-wldswd/)
+Please consult [SettersII.net](http://settlers2.net/documentation/world-map-file-format-wldswd/) for a detailed description of the original The Settlers 2 map format.
