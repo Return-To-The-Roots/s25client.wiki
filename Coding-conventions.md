@@ -34,3 +34,4 @@
 - `delete[]` should never be used. Use C++ structs (e.g. `vector`)
 - Use `boost::array`instead of plain C-arrays
 - Do __NOT__ use magic constants. All constants should be made named consts (or defines). For iterations, use iterators or actual sizes
+- Do not use printf/sprint/snprintf,fprintf,... They can easily cause buffer overflows. Use C++ streams instead
