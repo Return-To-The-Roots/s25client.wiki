@@ -4,6 +4,7 @@
 [How to install](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-install-RttR)  
 [Guide to buildings](https://github.com/Return-To-The-Roots/s25client/wiki/Guide-to-Buildings)  
 [Guide on jobs and tools](https://github.com/Return-To-The-Roots/s25client/wiki/Jobs-and-Tools)  
+[Coding Guide](https://github.com/Return-To-The-Roots/s25client/wiki/Coding-conventions)
   
 ###Additions  
 [Addons](https://github.com/Return-To-The-Roots/s25client/wiki/Addons)  
