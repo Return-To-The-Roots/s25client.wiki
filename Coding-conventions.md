@@ -24,13 +24,20 @@
     - Use static assert (boost) to check what is possible during compile-time
     - Use exceptions for enforcing stuff at runtime (e.g. parameter values, switch(enum) defaults)
     - Use `assert`s for general conditions that should be met, but are less critical or performance-wise expensive to check
+- Avoid unnecessary branches: No need for an `else` after a `return`. Additional branches require additional indentation which makes (especially) longer functions hard to read.
+- Avoid code duplication: If you write the same or very similar thing twice (even in one function), factor it out into a new function. This eases maintainability if one ever needs to change or fix that.
+- **Document your functions!**   
+    - put at least a one-liner in the header describing what it does
+    - For more complex functions include also pre-/post-conditions, special cases, ...
+    - If you have problems understanding a function and finally figured it out: Help others and add that to the docu
+    - Do not describe trivial things like "this is a copy-ctor/sets foo/gets bar" as this should be obvious from the function name (`FooBar(const FooBar&)` / `void setFoo(foo)` / `Bar getBar()`)
 
 # Safety
 
 - Use RAII idiom
     - Encapsulate all resources once they are acquired
     - Use STL collections (`vector`, `list`, ...)
-    - Use smart pointers (boost `unique_ptr`, `intrusive_shared_ptr`, `shared_pointer`, in that order)
+    - Use smart pointers (boost `unique_ptr`, `intrusive_shared_ptr`, `shared_pointer` in that order)
 - `delete[]` should never be used. Use C++ structs (e.g. `vector`)
 - Use `boost::array`instead of plain C-arrays
 - Do __NOT__ use magic constants. All constants should be made named consts (or defines). For iterations, use iterators or actual sizes
