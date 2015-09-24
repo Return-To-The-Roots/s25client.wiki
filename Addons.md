@@ -189,5 +189,7 @@ PH
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
 
 ##Trade
-PH  
+There is a video, that describes the trade addon:  
+[Addon - Trade ](https://www.youtube.com/watch?v=PIwP7o-7hzk&feature=youtu.be)  
+    
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
