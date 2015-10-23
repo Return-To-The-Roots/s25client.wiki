@@ -1,12 +1,12 @@
 ##Linux
-### I get missing dependencies when using CMake.
+1. I get missing dependencies when using CMake.   
 Make sure you installed all required packages as listed in the install guide.
 
-### I still get missing dependencies when using CMake but the missing ones are in `/usr/lib/x86_64-linux-gnu` folder
+2. I still get missing dependencies when using CMake but the missing ones are in `/usr/lib/x86_64-linux-gnu` folder   
 You have to add this folder to `CMAKE_PREFIX_PATH` either via the environment variable, by passing it to CMake with `-DCMAKE_PREFIX_PATH=/usr/lib/x86_64-linux-gnu` or by setting it in the GUI (`cmake-gui`) or `ccmake`
 
-### I don't have/don't want to use the static boost libraries and don't want to build them myself
+3. I don't have/don't want to use the static boost libraries and don't want to build them myself   
 You can use dynamic boost libraries too by setting the CMake variable `USE_STATIC_BOOST` to `OFF` (see above how)
 
-### I'm getting errors like `/usr/bin/ld: /usr/lib/x86_64-linux-gnu/libboost_filesystem.a(operations.o): relocation R_X86_64_32 against `__pthread_key_create@@GLIBC_2.2.5' can not be used when making a shared object; recompile with -fPIC`
+4. I'm getting errors like `/usr/bin/ld: /usr/lib/x86_64-linux-gnu/libboost_filesystem.a(operations.o): relocation R_X86_64_32 against `__pthread_key_create@@GLIBC_2.2.5' can not be used when making a shared object; recompile with `-fPIC`   
 Recompile boost with `-fPIC` or use dynamic boost libraries by setting `USE_STATIC_BOOST` to `OFF`
