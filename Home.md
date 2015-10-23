@@ -6,6 +6,7 @@
 [Guide to buildings](https://github.com/Return-To-The-Roots/s25client/wiki/Guide-to-Buildings)  
 [Guide on jobs and tools](https://github.com/Return-To-The-Roots/s25client/wiki/Jobs-and-Tools)  
 [Coding Guide](https://github.com/Return-To-The-Roots/s25client/wiki/Coding-conventions)
+[FAQ Compiling](https://github.com/Return-To-The-Roots/s25client/wiki/%5BFAQ%5D-Compiling)
   
 ###Additions  
 [Addons](https://github.com/Return-To-The-Roots/s25client/wiki/Addons)  
