@@ -10,6 +10,7 @@
 - Parameters, local variables: lowerCamelCase
 - Member variables: Suffix "\_" (e.g. `myMember_`)
 - Do not shadow variables (e.g. using the name of a member as a parameter)
+- Use imperative for setters and question-style for getters e.g. `LieSomewhere`, `Carry`, `Burn` and `IsLying`, `IsValid`, `CanChange`
 
 # General
 
