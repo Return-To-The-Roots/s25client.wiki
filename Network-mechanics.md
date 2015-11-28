@@ -47,7 +47,8 @@ Therefore the general algorithm is like this:
               If one is found, kick or warn him **and** *skip the rest of step i.* (try again a bit later)
             * Compare checksums of all GC-Messages (must be the same, else handle async)
             * Send GCs of AI-players
-            * Send a NWF-Done-Message with next GF number to execute
+            * Send a NWF-Done-Message with next GF number to execute   
+              This message acts as a replacement of the GC-Messages from the AIs as there might be no AIs at all which would make it impossible for the clients to wait for the server. In practice this can (currently) not happen, as the server and 1 client are coupled. So players would at least wait for that client. But this might change in the future (-> Dedicated server...)
         * Run AI for 1 Step
         * Increase GF number
     2. Relay messages
@@ -69,5 +70,10 @@ Attached a visualisation of the messages exchanged by the server (left) and the 
 ![](https://picload.org/image/picagii/rttrnetwork.png)
 
 Red boxes are the GFs. The gap between them is the NWF (where e.g. AI commands are send)
+
+I drew some arrows in the next image to show the dependencies of a NWF:   
+![](https://picload.org/image/picpoco/rttrnetwork.png)
+
+As you can see the NWF-Done-Message influences the second next NWF, *NOT* the immediately following one.
 
 ***Important***: I'm not completely sure about the graphic. In the current implementation, the game starts with GF 0 which is always a NWF (calculated by modulo and check for 0) but the server increases the GF# before checking for a NWF. This seems odd to me... But maybe that would explain, why the Done-Messages are working: The server would be (undetected by the clients) always a NWF ahead (not just a part of it)
