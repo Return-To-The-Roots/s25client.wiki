@@ -45,6 +45,7 @@ Therefore the general algorithm is like this:
         * If it is a NWF:
             * Search for lagging players by checking if a GC-Message (from last NWF) is missing    
               If one is found, kick or warn him **and** *skip the rest of step i.* (try again a bit later)
+            * Compare checksums of all GC-Messages (must be the same, else handle async)
             * Send GCs of AI-players
             * Send a NWF-Done-Message with next GF number to execute
         * Run AI for 1 Step
@@ -55,11 +56,11 @@ Therefore the general algorithm is like this:
 On the clients side it is now pretty straight-forward:
 
 - When StartGame-Message is received, load map, send empty GC-Message
-- When RealStart-Message is received, set/check first GF# and set GF-Length, then Start the game:
+- When RealStart-Message is received, set/check first GF# and set GF-Length, then start the game:
 - Repeat the following every n ms according to GF length:
     1. If it is a NWF:
         - Search for lagging players (non GC-Message received)    
           Skip the rest if one is found (try again later)
         - Execute the rest of the NWF (see Basics above)
-    2. 
-    
+    2. Execute GF (see Basics above)
+        - It is checked before this, if the next GF# is smaller than the GF# of the last NWF-Done-Message + the NWF-length. This should however be true in any case (***Need confirmation from other devs!***)
