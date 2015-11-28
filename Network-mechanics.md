@@ -69,3 +69,5 @@ Attached a visualisation of the messages exchanged by the server (left) and the 
 ![](https://picload.org/image/picagii/rttrnetwork.png)
 
 Red boxes are the GFs. The gap between them is the NWF (where e.g. AI commands are send)
+
+***Important***: I'm not completely sure about the graphic. In the current implementation, the game starts with GF 0 which is always a NWF (calculated by modulo and check for 0) but the server increases the GF# before checking for a NWF. This seems odd to me... But maybe that would explain, why the Done-Messages are working: The server would be (undetected by the clients) always a NWF ahead (not just a part of it)
