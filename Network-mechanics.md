@@ -64,3 +64,8 @@ On the clients side it is now pretty straight-forward:
         - Execute the rest of the NWF (see Basics above)
     2. Execute GF (see Basics above)
         - It is checked before this, if the next GF# is smaller than the GF# of the last NWF-Done-Message + the NWF-length. This should however be true in any case (***Need confirmation from other devs!***)
+
+Attached a visualisation of the messages exchanged by the server (left) and the client (right):   
+![](https://picload.org/image/picagii/rttrnetwork.png)
+
+Red boxes are the GFs. The gap between them is the NWF (where e.g. AI commands are send)
