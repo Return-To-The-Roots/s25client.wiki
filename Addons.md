@@ -36,18 +36,30 @@
 **Options**  
 * on
 * off(default)(s2)  
-
+  
 **Default Informationtext**  
 Enable AI Debugging Window
 (possible cheating)  
-
+  
 **Description**  
 If you enable this addon, you can debug some AI functions, like current jobs the AI creates. This also allows you to check mountain resources.
-
+   
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
 
 ## Adjust military strength
-PH  
+**Options**  
+* Maximum strength  
+* Medium strength(default)(s2-like)  
+* Minimum strength  
+
+**Default Informationtext**  
+Allows you to modify the strength increase of military ranks.
+
+**Description**  
+Maximum strength: One General kills ca. eleven Privates (11.5).   
+Medium strength: One General kills ca. six Privates (6.25).
+Minimum strenth: Each soldier gets one Hit Points for a rank up. Privates have three Hit Points so a Private First Class has four Hit Points. All other settings also increase hit chances for higher ranks, resulting in more hits for a higher rank fighting a lower rank, when set to Minimum strenght each soldier rank has the same chance for hitting.
+    
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
 
 ## Change defender bahavior
