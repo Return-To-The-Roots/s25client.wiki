@@ -64,7 +64,20 @@ Minimum strenth: Each soldier gets one Hit Points for a rank up. Privates have t
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
 
 ## Change defender bahavior
-PH  
+**Options**  
+* No Change(default)(s2)  
+* Disallow change   
+* Reduce reoccupying troops accordingly   
+  
+**Default Informationtext**  
+Allows to change the military setting 'defender'. You can choose to disallow any changes to that setting or you can limit the amount of reoccupying troops (during an attack) according to the defender setting.   
+  
+**Description**  
+If you disallow change, then ingame the bar is invisible and stays at the Settlers II default (60%). If you set this addon to 'Reduce reoccupying troops accordingly', you get as much reoccupying troops as you set defenders. Means if you set to 100% you get infinite soldier support, if you set it to 0% you get 0 soldiers as support during an attack.   
+
+**Video**   
+https://www.youtube.com/watch?v=bg8n7v9SXBU
+      
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
 
 ## Change gold deposits
