@@ -57,7 +57,7 @@ Allows you to modify the strength increase of military ranks.
 
 **Description**  
 Maximum strength: One General kills ca. eleven Privates (11.5).   
-Medium strength: One General kills ca. six Privates (6.25).
+Medium strength: One General kills ca. six Privates (6.25).   
 Minimum strenth: Each soldier gets one Hit Points for a rank up. Privates have three Hit Points so a Private First Class has four Hit Points. All other settings also increase hit chances for higher ranks, resulting in more hits for a higher rank fighting a lower rank, when set to Minimum strenght each soldier rank has the same chance for hitting.
     
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
@@ -132,6 +132,10 @@ PH
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
 
 ##Military Aid
+PH  
+[Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
+
+##Military Control
 PH  
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
 
