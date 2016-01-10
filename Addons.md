@@ -20,7 +20,7 @@
 * [Manual road enlargement](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#manual-road-enlargement)    
 * [Military Aid](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#military-aid)  
 * [Military Control](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#military-control)  
-* [Military Hitpoints](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#military-control)  
+* [Military Hitpoints](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#military-hitpoints)  
 * [More trees spawn animals](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#more-trees-spawn-animals)  
 * [Race specific catapult graphics](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#race-specific-catapult-graphics)  
 * [Refund materials when building is destroyed](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#refund-materials-when-building-is-destroyed)  
