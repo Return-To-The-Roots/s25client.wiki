@@ -20,6 +20,7 @@
 * [Manual road enlargement](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#manual-road-enlargement)    
 * [Military Aid](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#military-aid)  
 * [Military Control](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#military-control)  
+* [Military Hitpoints](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#military-control)  
 * [More trees spawn animals](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#more-trees-spawn-animals)  
 * [Race specific catapult graphics](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#race-specific-catapult-graphics)  
 * [Refund materials when building is destroyed](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#refund-materials-when-building-is-destroyed)  
@@ -139,8 +140,27 @@ PH
 PH  
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
 
-##Military Control
-PH  
+##Military Hitpoints
+**Options**  
+* on
+* off(default)(s2)  
+  
+**Default Informationtext**  
+Allows you to see the hitpoints of units in military buildings.
+  
+**Description**  
+The current hitpoints are displayed in any military building for any soldier.  
+Red: Current Hitpoints are below 50%   
+Yellow: Current Hitpoints are below 100% but not below 50%
+Green: Current Hitpoints are at maximum  
+  
+
+![](https://picload.org/image/wrpoadg/hp.png)   
+Example:   
+6 Soldiers are at maximum Hitpoints   
+1 Soldier is below 100% Hitpoints but not below 50%   
+2 Soldiers are below 50% Hitpoints   
+   
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
 
 ##More trees spawn animals
