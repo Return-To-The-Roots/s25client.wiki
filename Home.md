@@ -16,7 +16,7 @@
 [Map File Format](https://github.com/Return-To-The-Roots/s25client/wiki/Map-File-Format#map-file-format)  
    
 ###Bugs  
-[Asyncs](https://github.com/Return-To-The-Roots/s25client/wiki/Async---What-is-that-and-how-to-help-fixing-it%3F) 
+[Asyncs](https://github.com/Return-To-The-Roots/s25client/wiki/Async---What-is-that-and-how-to-help-fixing-it%3F)   
 [Testing](https://github.com/Return-To-The-Roots/s25client/wiki/Testing)
 
 ###Mapping  
