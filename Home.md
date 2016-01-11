@@ -17,6 +17,7 @@
    
 ###Bugs  
 [Asyncs](https://github.com/Return-To-The-Roots/s25client/wiki/Async---What-is-that-and-how-to-help-fixing-it%3F) 
+[Testing](https://github.com/Return-To-The-Roots/s25client/wiki/Testing)
 
 ###Mapping  
 [Map Editor](https://github.com/Return-To-The-Roots/s25client/wiki/Map-Editor)  
