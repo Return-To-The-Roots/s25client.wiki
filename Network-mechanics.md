@@ -75,5 +75,3 @@ I drew some arrows in the next image to show the dependencies of a NWF:
 ![](https://picload.org/image/picpoco/rttrnetwork.png)
 
 As you can see the NWF-Done-Message influences the second next NWF, *NOT* the immediately following one.
-
-***Important***: I'm not completely sure about the graphic. In the current implementation, the game starts with GF 0 which is always a NWF (calculated by modulo and check for 0) but the server increases the GF# before checking for a NWF. This seems odd to me... But maybe that would explain, why the Done-Messages are working: The server would be (undetected by the clients) always a NWF ahead (not just a part of it)
