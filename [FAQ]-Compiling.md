@@ -1,3 +1,7 @@
+##Windows
+1. **How can I execute my self-compiled RTTR?**   
+Just run it from inside VS. The `ALL_BUILD` project should be selected as the start project (default) and is correctly set up for running/debugging. Outside of VS you have to set the execution directory to the build folder (create a shortcut and change its properties)
+
 ##Linux
 1. **I get missing dependencies when using CMake.**   
 Make sure you installed all required packages as listed in the install guide.
