@@ -99,6 +99,9 @@ rttr.MissionStatement(0, "Diary", "Forth day\n\n\nThere are ", rttr.GetBuildingC
 **rttr.AIConstructionOrder(player,x,y,buildingtype)**  
 orders ai to build buildingtype at the given x,y location (ai will usually retry at a nearby location if the location is bad)  
   
+**rttr.ModifyPlayerHQ(player, isTent)**  
+Sets whether the players HQ is shown as a tent (1) or not (0)
+
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#content)  
   
 ## GD_*:  
