@@ -22,7 +22,7 @@
 * [Military Control](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#military-control)  
 * [Military Hitpoints](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#military-hitpoints)  
 * [More trees spawn animals](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#more-trees-spawn-animals)  
-* [Number of scouts required for exploration expedition](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#more-trees-spawn-animals)  
+* [Number of scouts required for exploration expedition](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#number-of-scouts-required-for-exploration-expedition)  
 * [Race specific catapult graphics](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#race-specific-catapult-graphics)  
 * [Refund materials when building is destroyed](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#refund-materials-when-building-is-destroyed)  
 * [Refund materials when emergeny program is active](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#refund-materials-when-emergeny-program-is-active)  
@@ -182,7 +182,19 @@ PH
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
 
 ##Number of scouts required for exploration expedition
-PH  
+**Options**  
+* Minimal  
+* Fewer  
+* Normal(default)(s2)  
+* More   
+* Max  
+  
+**Default Informationtext**  
+Allows to change the required number of scouts for an exploration via ship Note: Setting this to low might make some maps imbalanced!  
+  
+**Description**  
+You can control the number of scouts for an exploration expedition. By default an exploration expedition needs 3 scouts to take of. The minimal setting sets the required number to 1, the max setting sets the required number to 5. With this addon you can imbalance some seamaps or you can even slow down the complete game (gameplay). Only change this if you know the map and what you are doing!  
+
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
 
 ##Race specific catapult graphics
@@ -196,7 +208,6 @@ PH
 ##Refund materials when emergeny program is active
 PH  
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
-
 
 ##Sea attack settings
 **Options**
