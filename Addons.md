@@ -22,6 +22,7 @@
 * [Military Control](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#military-control)  
 * [Military Hitpoints](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#military-hitpoints)  
 * [More trees spawn animals](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#more-trees-spawn-animals)  
+* [Number of scouts required for exploration expedition](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#more-trees-spawn-animals)  
 * [Race specific catapult graphics](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#race-specific-catapult-graphics)  
 * [Refund materials when building is destroyed](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#refund-materials-when-building-is-destroyed)  
 * [Refund materials when emergeny program is active](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#refund-materials-when-emergeny-program-is-active)  
@@ -177,6 +178,10 @@ Example:
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
 
 ##More trees spawn animals
+PH  
+[Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
+
+##Number of scouts required for exploration expedition
 PH  
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
 
