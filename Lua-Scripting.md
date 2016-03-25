@@ -1,7 +1,9 @@
 # Content:  
 [Information](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#information)  
 [Events](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#events)  
-[Functions](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#functions)  
+[Functions](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#base-functions-callable-in-settings-and-game)  
+[Player](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#luaplayerbase)  
+[World](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#luaworld)  
 [GD_*](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#gd_)  
 [BLD_*](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#bld_)  
 [JOB_*](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#job_)  
@@ -10,12 +12,52 @@
 
 ## Information:  
 LUA scripts are loaded from pathtomap.lua for a map at pathtomap.swd. The game will look for a file ending in '.lua' instead of '.swd'. Please be aware that case matters for some operating systems. The file will be sent to all clients, overwriting files in the user's own rttr MAPS directory.  
+
+The new LUA interface is object oriented. This means all RTTR entities are objects and hence functions must be invoked with `rttr:MyFunc()` instead of `rttr.MyFunc`.
+
+LUA scripts (can) contain 2 parts: One that is used during game creating (e.g. set resources, nations, fixed settings...) and one that runs during the game and reacts on events.
   
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#content)  
   
 ## Events:  
-**onStart()**  
-called at the start of the game, after the headquarters are placed.
+### Settings:
+**onSettingsInit(isSinglePlayer, isSavegame)**   
+Called when the game settings screen is entered. Can be used to set up some dependent variables.   
+**ONLY** function called for all players. All other events are called only for host
+
+**onSettingsReady()**   
+Called when the settings screen is initialized and player manipulations are possible
+
+**onPlayerJoined(playerIdx)**   
+Called whenever a player joined.
+
+**onPlayerLeft(playerIdx)**   
+Called when a player has left
+
+**onPlayerReady(playerIdx)**   
+Called when a player pressed "ready". For the host player this means the game is starting (or host tries to)
+
+**getAllowedChanges()**   
+Should return a map with string keys and bool values. If the bool is false, the given option cannot be changed. If a key does not exist, a default value is used:   
+- general(false): Settings like lock teams, team view, ...
+- addonsAll(false): Cannot change any addon
+- addonsSome(false): Can only change addons in list returned by `getAllowedAddons`
+- swapping(false): Swap places
+- playerState(false): Change player slots (add/change AI, ...)
+- aiNation, aiColor, aiTeam (all true): Change values of AI
+
+**getAllowedAddons()**   
+Only meaningfull if `addonsAlL=false` and `addonsSome=true`: Return a list with addonIds that the host can change
+
+### Game:   
+**onStart(isFirstStart)**  
+called at the start of the game, after the headquarters are placed. isFirstStart is true, if the game was just created and false for savegames
+
+**onSave(serializer)**  
+Called when the game is being saved. LUA data can be saved to the passed `Serializer` object
+
+**onLoad(serializer)**  
+Called when the game is loaded (before onStart). LUA data can be loaded from the `Serializer` object in the same order they are saved (FIFO)
 
 **onOccupied(player_id, x, y)**  
 called every time a point on the map gets occupied by a player.
@@ -30,235 +72,336 @@ Gets called every game frame.
 Given resource (0=iron, 1=gold, 2=coal, 3=granite, 4=water) was found at x,y.  
   
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#content)  
+
+## Base functions (callable in settings and game):
+Reference: https://github.com/Return-To-The-Roots/s25client/blob/master/lua/LuaInterfaceBase.h
+
+**rttr:Log(message)**  
+Log to console.
+
+**rttr:IsHost()**  
+True/false
+
+**rttr:GetPlayerCount()**  
+unsigned number
+
+**rttr:GetLocalPlayerIdx()**  
+unsigned number (0-based!)
+
+**rttr:MsgBox(title, message, isError = false)**  
+Show a message box to the current user. isError is used to show a red or green icon.   
+Note: Opening another message box before the first one was closed will close the first
+
+**rttr:MsgBoxEx(title, message, iconFile, iconIdx[, iconX, iconY])**  
+Show a message box to the current user. `iconIdx` is the index into `iconFile` (name w/o extension) of the icon to use. The file must be loaded at this point! (Safe use "io")   
+Note: Opening another message box before the first one was closed will close the first
+
+[Back](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#content)  
+
+## Settings functions (callable in settings only):
+Reference: https://github.com/Return-To-The-Roots/s25client/blob/master/lua/LuaInterfaceSettings.h   
+**Important: All functions can only be used by the host!**
+
+**rttr:GetPlayer(playerIdx)**  
+Get the player with the given index (0-based) -> `ServerPlayer`
+
+**rttr:SetAddon(addonId, value)**  
+Change an addon
+
+**rttr:ResetAddons()**   
+Set all addons to S2 defaults
+
+**rttr:SetGameSettings(settings)**   
+Set the settings with a table of keys:   
+- speed: GS_VERYSLOW, GS_SLOW, GS_NORMAL, GS_FAST, GS_VERYFAST
+- objective: GO_NONE, GO_CONQUER3_4, GO_TOTALDOMINATION
+- startWares: SWR_VLOW, SWR_LOW, SWR_NORMAL, SWR_ALOT
+- fow: EXP_DISABLED, EXP_CLASSIC, EXP_FOGOFWAR, EXP_FOGOFWARE_EXPLORED
+- lockedTeams, teamView, randomStartPosition: true/false
+
+[Back](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#content)  
+
+## Gamefunctions (callable in game only):
+Reference: https://github.com/Return-To-The-Roots/s25client/blob/master/lua/LuaInterfaceGame.h   
+**Important: All state-changing functions should be executed by all players at the same time (GF), or there will be asyncs!**
+
+**rttr:ClearResources()**  
+Remove all workers and wares from all players warehouses.
+
+**rttr:GetGF()**  
+Return the current game frame number.
+
+**rttr:Chat(player, message)**  
+Send message to player (-1 for all players).
+
+**rttr:MissionStatement(player, title, message)**  
+Send mission statement to player:
+rttr:MissionStatement(0, "Diary", "Forth day\n\n\nThere are " .. rttr:GetPlayerCount() .. " players.")
+
+**rttr:PostMessage(player, message)**  
+Send post message to player.
+
+**rttr:PostMessageWithLocation(player, message, x, y)**  
+Send post message to player (with location x, y).
+
+**rttr:GetPlayer(playerIdx)**  
+Get the player with the given index (0-based) -> `LuaPlayer`
+
+**rttr:GetWorld()**  
+Get the world object -> `LuaWorld`
+
+[Back](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#content)  
+
+## PlayerBase (functions available in settings and game):   
+Reference: https://github.com/Return-To-The-Roots/s25client/blob/master/lua/LuaPlayerBase.h   
+
+**GetName()**  
+
+**GetNation()**  
+NAT_AFRICANS, NAT_JAPANESE, NAT_ROMANS, NAT_VIKINGS, NAT_BABYLONIANS
+
+**GetTeam()**  
+TM_NOTEAM, TM_RANDOMTEAM, TM_RANDOMTEAM2, TM_RANDOMTEAM3, TM_RANDOMTEAM4, TM_TEAM1, TM_TEAM2, TM_TEAM3, TM_TEAM4
+
+**GetColor()**  
+
+**IsHuman()**  
+
+**IsAI()**  
+
+**IsClosed()**  
+
+**IsFree()**  
+
+**GetAILevel()**  
+0: Dummy, 1-3 = Easy-Hard
+
+[Back](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#content)  
+
+## LuaServerPlayer (For settings):
+Reference: https://github.com/Return-To-The-Roots/s25client/blob/master/lua/LuaServerPlayer.h   
+
+**SetNation(Nation)**  
+
+**SetTeam(Team)**  
+
+**SetColor(olorIdx)**  
+
+**Close()**  
+
+**SetAI(level)**  
+
+[Back](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#content)  
+
+## LuaPlayer (Ingame-player object):
+Reference: https://github.com/Return-To-The-Roots/s25client/blob/master/lua/LuaPlayer.h   
+**player:EnableBuilding(type, notify)**  
+Enable the building specified for the player. If notify is true, the players gets a notification that the building is now available
+
+**DisableBuilding(type)**  
+Disable the building for the player
+
+**EnableAllBuildings()**  
+
+**DisableAllBuildings()**  
+
+**SetRestrictedArea(x1,y1, ...)**  
+Restrict the area a player may have territory in. If called without any x/y-values, the restrictions are lifted. Otherwise, the coordinates specify one or multiple polygons the player may have territory in. A polygon inside a polygon will create a hole in it. To specify multiple polygons, start with a 0,0-pair followed by the first polygon, another 0,0-pair, the second polygon etc. and a final 0,0-pair at the end. For multiple polygons, each polygons first point has to be repeated at the end of it.
+
+**ClearResources()**   
+Remove all wares and workers from all warehouses
+
+**AddWares(wareMap)**  
+Add the specified goods to the players first warehouse. Keys must be `GoodType`s and values unsigned numbers
+
+**AddPeople(peopleMap)**  
+Add the specified people to the player's first warehouse. Keys must be `Job`s and values unsigned numbers
+
+**GetBuildingCount(building_type)**  
+Get number of buildings a player has of a given type.
+
+**GetWareCount(ware_type)**  
+Get number of wares a player has of a given type.
+
+**GetPeopleCount(job_type)**  
+Get number of people a player has with a given job.
+
+**AIConstructionOrder(x,y,buildingtype)**  
+order ai to build buildingtype at the given x,y location (ai will usually retry at a nearby location if the location is bad) Returns true, if the order was submitted. False otherwise.   
+Ignored, if player is not the host (returns always true)
   
-## Functions:
-**rttr.AddWares(player, type, amount, ...)**  
-Add the specified goods to the player's first warehouse. 'type' and 'amount' may be repeated, but have to appear in pairs.
+**ModifyHQ(isTent)**  
+Set whether the players HQ is shown as a tent (1) or not (0)
 
-**rttr.AddPeople(player, type, amount, ...)**  
-Add the specified people to the player's first warehouse. 'type' and 'amount' may be repeated, but have to appear in pairs.
+**GetHQPos()**
+Return x,y of the players HQ
 
-**rttr.EnableBuilding(player, type, ...)**  
-Enable the buildings specified after player. 'type' may be repeated to enable multiple buildings.
-With no type given, all buildings are enabled.
+[Back](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#content)  
 
-**rttr.DisableBuilding(player, type, ...)**  
-Disable the buildings specified after player. 'type' may be repeated to disable multiple buildings.
-With no type given, all buildings are disabled.
+##LuaWorld   
+Reference: https://github.com/Return-To-The-Roots/s25client/blob/master/lua/LuaWorld.h   
 
-**rttr.SetRestrictedArea(player, x1,y1, ...)**  
-This restricts the area a player may have territory in. If called without any x/y-values, the restrictions are lifted. Otherwise, the coordinates specify one or multiple polygons the player may have territory in. A polygon inside a polygon will create a hole in it. To specify multiple polygons, start with a 0,0-pair followed by the first polygon, another 0,0-pair, the second polygon etc. and a final 0,0-pair at the end. For multiple polygons, each polygons first point has to be repeated at the end of it.
+**AddEnvObject(x, y, id, file = 0xFFFF)**  
+Adds new environment object. Only environment/static objects and empty space can be overwritten.
+id: id in file
+file: 0xFFFF map_?_z.lst, 0-5 mis?bobs.lst
 
-**rttr.GetGF()**  
-Returns the current game frame number.
-
-**rttr.AddStaticObject(x, y, id, file = 0xFFFF, size = 0)**  
+**AddStaticObject(x, y, id, file = 0xFFFF, size = 0)**  
 Adds new static object. Only environment/static objects and empty space can be overwritten.
 id: id in file
 file: 0xFFFF map_?_z.lst, 0-5 mis?bobs.lst
 size: 0 for hut, 1 for house, 2 for castle.
-See [GameWorld.cpp](http://bazaar.launchpad.net/~flosoft/s25rttr/trunk/view/head:/src/GameWorld.cpp#L264)
-
-**rttr.AddEnvObject(x, y, id, file = 0xFFFF)**  
-Adds new environment object. Only environment/static objects and empty space can be overwritten.
-id: id in file
-file: 0xFFFF map_?_z.lst, 0-5 mis?bobs.lst
-See [GameWorld.cpp](http://bazaar.launchpad.net/~flosoft/s25rttr/trunk/view/head:/src/GameWorld.cpp#L264)
-
-**rttr.Chat(player, message...)**  
-Sends message to player (-1 for all players).
-
-**rttr.Log(message...)**  
-Log to console.
-
-**rttr.PostMessage(player, message...)**  
-Send post message to player.
-
-**rttr.PostMessageWithLocation(player, x, y, message...)**  
-Send post message to player (with location x, y).
-
-**rttr.PostNewBuildings(player, building_type...)**  
-Inform player that he can now build building_type.
-
-**rttr.GetPlayerCount()**  
-Returns number of players.
-
-**rttr.GetPeopleCount(player, job_type)**  
-Get number of people a player has with a given job.
-
-**rttr.GetWareCount(player, ware_type)**  
-Get number of wares a player has of a given type.
-
-**rttr.GetBuildingCount(player, building_type)**  
-Get number of buildings a player has of a given type.
-
-**rttr.MissionStatement(player, title, message...)**  
-Send mission statement to player:
-rttr.MissionStatement(0, "Diary", "Forth day\n\n\nThere are ", rttr.GetBuildingCount(0, BLD_WELL), " wells now.")
-
-**rttr.AIConstructionOrder(player,x,y,buildingtype)**  
-orders ai to build buildingtype at the given x,y location (ai will usually retry at a nearby location if the location is bad)  
-  
-**rttr.ModifyPlayerHQ(player, isTent)**  
-Sets whether the players HQ is shown as a tent (1) or not (0)
 
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#content)  
   
 ## GD_*:  
-0 = GD_BEER  
-1 = GD_TONGS  
-2 = GD_HAMMER   
-3 = GD_AXE  
-4 = GD_SAW  
-5 = GD_PICKAXE  
-6 = GD_SHOVEL  
-7 = GD_CRUCIBLE  
-8 = GD_RODANDLINE  
-9 = GD_SCYTHE  
-10 = GD_WATEREMPTY  
-11 = GD_WATER  
-12 = GD_CLEAVER  
-13 = GD_ROLLINGPIN  
-14 = GD_BOW  
-15 = GD_BOAT  
-16 = GD_SWORD  
-17 = GD_IRON  
-18 = GD_FLOUR  
-19 = GD_FISH  
-20 = GD_BREAD  
-21 = GD_SHIELDROMANS  
-22 = GD_WOOD  
-23 = GD_BOARDS  
-24 = GD_STONES  
-25 = GD_SHIELDVIKINGS  
-26 = GD_SHIELDAFRICANS  
-27 = GD_GRAIN  
-28 = GD_COINS  
-29 = GD_GOLD  
-30 = GD_IRONORE  
-31 = GD_COAL  
-32 = GD_MEAT  
-33 = GD_HAM  
-34 = GD_SHIELDJAPANESE  
-35 = GD_NOTHING  
+--> https://github.com/Return-To-The-Roots/s25client/blob/master/gameTypes/GoodTypes.h   
+GD_BEER  
+GD_TONGS  
+GD_HAMMER   
+GD_AXE  
+GD_SAW  
+GD_PICKAXE  
+GD_SHOVEL  
+GD_CRUCIBLE  
+GD_RODANDLINE  
+GD_SCYTHE  
+GD_WATER  
+GD_CLEAVER  
+GD_ROLLINGPIN  
+GD_BOW  
+GD_BOAT  
+GD_SWORD  
+GD_IRON  
+GD_FLOUR  
+GD_FISH  
+GD_BREAD  
+GD_SHIEL  
+GD_WOOD  
+GD_BOARDS  
+GD_STONES  
+GD_GRAIN  
+GD_COINS  
+GD_GOLD  
+GD_IRONORE  
+GD_COAL  
+GD_MEAT  
+GD_HAM  
   
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#content)  
   
 ## BLD_*:  
-0 = BLD_HEADQUARTERS  
-1 = BLD_BARRACKS       
-2 = BLD_GUARDHOUSE    
-3 = BLD_NOTHING2       
-4 = BLD_WATCHTOWER     
-5 = BLD_NOTHING3       
-6 = BLD_NOTHING4       
-7 = BLD_NOTHING5       
-8 = BLD_NOTHING6       
-9 = BLD_FORTRESS       
-10 = BLD_GRANITEMINE     
-11 = BLD_COALMINE       
-12 = BLD_IRONMINE       
-13 = BLD_GOLDMINE       
-14 = BLD_LOOKOUTTOWER    
-15 = BLD_NOTHING7       
-16 = BLD_CATAPULT      
-17 = BLD_WOODCUTTER     
-18 = BLD_FISHERY        
-19 = BLD_QUARRY         
-20 = BLD_FORESTER       
-21 = BLD_SLAUGHTERHOUSE  
-22 = BLD_HUNTER         
-23 = BLD_BREWERY        
-24 = BLD_ARMORY         
-25 = BLD_METALWORKS    
-26 = BLD_IRONSMELTER   
-27 = BLD_CHARBURNER     
-28 = BLD_PIGFARM        
-29 = BLD_STOREHOUSE     
-30 = BLD_NOTHING9       
-31 = BLD_MILL           
-32 = BLD_BAKERY         
-33 = BLD_SAWMILL       
-34 = BLD_MINT          
-35 = BLD_WELL           
-36 = BLD_SHIPYARD      
-37 = BLD_FARM          
-38 = BLD_DONKEYBREEDER  
-39 = BLD_HARBORBUILDING  
-40 = BLD_NOTHING  
+--> https://github.com/Return-To-The-Roots/s25client/blob/master/gameTypes/BuildingTypes.h   
+BLD_HEADQUARTERS  
+BLD_BARRACKS       
+BLD_GUARDHOUSE    
+BLD_WATCHTOWER     
+BLD_FORTRESS       
+BLD_GRANITEMINE     
+BLD_COALMINE       
+BLD_IRONMINE       
+BLD_GOLDMINE       
+BLD_LOOKOUTTOWER    
+BLD_CATAPULT      
+BLD_WOODCUTTER     
+BLD_FISHERY        
+BLD_QUARRY         
+BLD_FORESTER       
+BLD_SLAUGHTERHOUSE  
+BLD_HUNTER         
+BLD_BREWERY        
+BLD_ARMORY         
+BLD_METALWORKS    
+BLD_IRONSMELTER   
+BLD_CHARBURNER     
+BLD_PIGFARM        
+BLD_STOREHOUSE     
+BLD_MILL           
+BLD_BAKERY         
+BLD_SAWMILL       
+BLD_MINT          
+BLD_WELL           
+BLD_SHIPYARD      
+BLD_FARM          
+BLD_DONKEYBREEDER  
+BLD_HARBORBUILDING  
   
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#content)  
   
 ## JOB_*:  
-0 = JOB_HELPER            
-1 = JOB_WOODCUTTER        
-2 = JOB_FISHER            
-3 = JOB_FORESTER          
-4 = JOB_CARPENTER         
-5 = JOB_STONEMASON        
-6 = JOB_HUNTER            
-7 = JOB_FARMER            
-8 = JOB_MILLER            
-9 = JOB_BAKER             
-10 = JOB_BUTCHER           
-11 = JOB_MINER             
-12 = JOB_BREWER            
-13 = JOB_PIGBREEDER        
-14 = JOB_DONKEYBREEDER     
-15 = JOB_IRONFOUNDER       
-16 = JOB_MINTER            
-17 = JOB_METALWORKER       
-18 = JOB_ARMORER           
-19 = JOB_BUILDER           
-20 = JOB_PLANER            
-21 = JOB_PRIVATE           
-22 = JOB_PRIVATEFIRSTCLASS  
-23 = JOB_SERGEANT          
-24 = JOB_OFFICER           
-25 = JOB_GENERAL           
-26 = JOB_GEOLOGIST         
-27 = JOB_SHIPWRIGHT        
-28 = JOB_SCOUT             
-29 = JOB_PACKDONKEY        
-30 = JOB_BOATCARRIER       
-31 = JOB_CHARBURNER        
-32 = JOB_NOTHING   
+--> https://github.com/Return-To-The-Roots/s25client/blob/master/gameTypes/JobTypes.h   
+JOB_HELPER            
+JOB_WOODCUTTER        
+JOB_FISHER            
+JOB_FORESTER          
+JOB_CARPENTER         
+JOB_STONEMASON        
+JOB_HUNTER            
+JOB_FARMER            
+JOB_MILLER            
+JOB_BAKER             
+JOB_BUTCHER           
+JOB_MINER             
+JOB_BREWER            
+JOB_PIGBREEDER        
+JOB_DONKEYBREEDER     
+JOB_IRONFOUNDER       
+JOB_MINTER            
+JOB_METALWORKER       
+JOB_ARMORER           
+JOB_BUILDER           
+JOB_PLANER            
+JOB_PRIVATE           
+JOB_PRIVATEFIRSTCLASS  
+JOB_SERGEANT          
+JOB_OFFICER           
+JOB_GENERAL           
+JOB_GEOLOGIST         
+JOB_SHIPWRIGHT        
+JOB_SCOUT             
+JOB_PACKDONKEY        
+JOB_BOATCARRIER       
+JOB_CHARBURNER        
+JOB_NOTHING   
   
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#content)  
   
 ##Example:
     -- start callback, called after everything is set up  
-    function onStart()  
+    function onStart(isFirstStart)  
+        if(not isFirstStart) then
+            return
+        end
         -- add 100 generals and 10 officers for player 0  
-        rttr.AddPeople(0, JOB_GENERAL, 100, JOB_OFFICER, 10)  
+        rttr:GetPlayer(0):AddPeople({[JOB_GENERAL] = 100, [JOB_OFFICER] = 10})  
+        -- disable barracks (building 1) for player 0
+        rttr:GetPlayer(0):DisableBuilding(BLD_BARRACKS)
+        
+        -- restrictions for player 0
+        rttr:GetPlayer(0):SetRestrictedArea(0,42, 255,42, 255,255, 0,255)
     end  
       
     function onGameFrame(no)
         -- every 100 gf...
         if no % 100 == 0 then
             -- for all players..
-            for player = 0, rttr.GetPlayerCount() - 1 do
-                rttr.Chat(0xFFFFFFFF, "[Player ", player, " @GF ", rttr.GetGF() , "] helpers: ", rttr.GetPeopleCount(player, JOB_HELPER), ", wells: ", rttr.GetBuildingCount(player, BLD_WELL), ", water: ", rttr.GetWareCount(player, GD_WATER))
+            for player = 1, rttr:GetPlayerCount() do
+                pl = rttr:GetPlayer(player - 1)
+                rttr:Chat(0xFFFFFFFF, "[Player "..pl:GetName().." @GF "..rttr:GetGF().."] helpers: "..pl:GetPeopleCount(JOB_HELPER)..", wells: "..pl:GetBuildingCount(BLD_WELL)..", water: "..pl:GetWareCount(GD_WATER))
             end
         end
     end
     
     -- just output a message for now
     function onOccupied(player, x, y)
-        rttr.Log("Point occupied: ", player, ": ", x, ",", y)
+        rttr:Log("Point occupied: "..player..": "..x..","..y)
     end
     
     -- just output a message for now
     function onExplored(player, x, y)
-        rttr.Log("Point explored: ", player, ": ", x, ",", y)
+        rttr:Log("Point explored: "..player..": "..x..","..y)
     end
-    
-    -- disable barracks (building 1) for player 0
-    rttr.DisableBuilding(0, BLD_BARRACKS)
-
-    -- restrictions for player 0
-    rttr.SetRestrictedArea(0, 0,42, 255,42, 255,255, 0,255)
-  
+      
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#content)  
   
 ## Videos:  
