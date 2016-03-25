@@ -2,7 +2,7 @@
 [Information](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#information)  
 [Events](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#events)  
 [Functions](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#base-functions-callable-in-settings-and-game)  
-[Player](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#luaplayerbase)  
+[Player](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#playerbase-functions-available-in-settings-and-game)  
 [World](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#luaworld)  
 [GD_*](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#gd_)  
 [BLD_*](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#bld_)  
