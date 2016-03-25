@@ -402,6 +402,8 @@ JOB_NOTHING
         rttr:Log("Point explored: "..player..": "..x..","..y)
     end
       
+For a more complete example usage of all functions have a look at https://github.com/Return-To-The-Roots/s25client/blob/master/tests/maps/LuaFunctions.lua
+
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#content)  
   
 ## Videos:  
