@@ -14,3 +14,9 @@ You can use dynamic boost libraries too by setting the CMake variable `USE_STATI
 
 4. **I'm getting errors like** `/usr/bin/ld: /usr/lib/x86_64-linux-gnu/libboost_filesystem.a(operations.o): relocation R_X86_64_32 against '__pthread_key_create@@GLIBC_2.2.5' can not be used when making a shared object; recompile with '-fPIC'`   
 Recompile boost with `-fPIC` or use dynamic boost libraries by setting `USE_STATIC_BOOST` to `OFF`
+
+## Mac OS X
+1. **CMake cannot find gettext/msgmerge/msgfmt**   
+Make sure you installed gettext (e.g. via brew) and msgmerge and msgfmt are in your path. You can either use `brew link --force gettext` or `export PATH="<path-to-msgmerge-bin-folder>:$PATH"`. Last option is setting the `CMAKE_PREFIX_PATH` like: `./cmake.sh ... -DCMAKE_PREFIX_PATH=/usr/local/opt/gettext` (Adjust your path if necessary)
+2. **CMake cannot find SDL**
+This can happen if you have SDL2 installed too. You can make CMake find your version by setting `SDLDIR` to its path. E.g.: `SDLDIR=/usr/local/opt/sdl ./cmake.sh ...`
