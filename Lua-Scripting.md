@@ -7,6 +7,7 @@
 [GD_*](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#gd_)  
 [BLD_*](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#bld_)  
 [JOB_*](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#job_)  
+[RES_*](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#res_)  
 [Example](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#example)  
 [Videos](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#videos)  
 
@@ -69,7 +70,7 @@ called every time a point on the map becomes visible for a player.
 Gets called every game frame.
 
 **onResourceFound(player_id, x, y, type, quantity)**  
-Given resource (0=iron, 1=gold, 2=coal, 3=granite, 4=water) was found at x,y.  
+Given resource (RES_IRON, RES_GOLD, RES_COAL, RES_GRANITE or RES_WATER) was found at x,y.  
   
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#content)  
 
@@ -255,7 +256,7 @@ size: 0 for hut, 1 for house, 2 for castle.
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#content)  
   
 ## GD_*:  
---> https://github.com/Return-To-The-Roots/s25client/blob/master/gameTypes/GoodTypes.h   
+--> https://github.com/Return-To-The-Roots/s25client/blob/master/src/gameTypes/GoodTypes.h   
 GD_BEER  
 GD_TONGS  
 GD_HAMMER   
@@ -291,7 +292,7 @@ GD_HAM
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#content)  
   
 ## BLD_*:  
---> https://github.com/Return-To-The-Roots/s25client/blob/master/gameTypes/BuildingTypes.h   
+--> https://github.com/Return-To-The-Roots/s25client/blob/master/src/gameTypes/BuildingTypes.h   
 BLD_HEADQUARTERS  
 BLD_BARRACKS       
 BLD_GUARDHOUSE    
@@ -329,7 +330,7 @@ BLD_HARBORBUILDING
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#content)  
   
 ## JOB_*:  
---> https://github.com/Return-To-The-Roots/s25client/blob/master/gameTypes/JobTypes.h   
+--> https://github.com/Return-To-The-Roots/s25client/blob/master/src/gameTypes/JobTypes.h   
 JOB_HELPER            
 JOB_WOODCUTTER        
 JOB_FISHER            
@@ -364,6 +365,16 @@ JOB_BOATCARRIER
 JOB_CHARBURNER        
 JOB_NOTHING   
   
+[Back](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#content)  
+
+## RES_*:  
+--> https://github.com/Return-To-The-Roots/s25client/blob/master/src/gameTypes/Resource.h
+RES_IRON
+RES_GOLD
+RES_COAL
+RES_GRANITE
+RES_WATER
+
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#content)  
   
 ##Example:
