@@ -368,12 +368,12 @@ JOB_NOTHING
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#content)  
 
 ## RES_*:  
---> https://github.com/Return-To-The-Roots/s25client/blob/master/src/gameTypes/Resource.h
-RES_IRON
-RES_GOLD
-RES_COAL
-RES_GRANITE
-RES_WATER
+--> https://github.com/Return-To-The-Roots/s25client/blob/master/src/gameTypes/Resource.h        
+RES_IRON        
+RES_GOLD        
+RES_COAL        
+RES_GRANITE        
+RES_WATER        
 
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#content)  
   
