@@ -4,6 +4,12 @@
 - 64Bit compilation on MSVC is currently not supported
 - Compilation **MUST** finish without any warnings
 
+# Testing / Bug fixing
+
+- For each Bug fixed/feature added, there should be a test (GUI excluded until this is possible too)
+- Keep tests small, complete and descriptive
+- Some tests may run differently based on the Random Generator, make sure they succeed in all cases but keep the constraints tight
+
 # Naming
 
 - Classes/Structs: UpperCamelCase
