@@ -8,7 +8,8 @@
 
 - For each Bug fixed/feature added, there should be a test (GUI excluded until this is possible too)
 - Keep tests small, complete and descriptive
-- Some tests may run differently based on the Random Generator, make sure they succeed in all cases but keep the constraints tight
+- Some tests may run differently based on the Random Generator (RNG), make sure they succeed in all cases but keep the constraints tight
+- If a test fails suddenly, it may depend on the RNG. Make sure the behaviour is correct before e.g increasing max. GF amount to wait till the event is checked
 
 # Naming
 
