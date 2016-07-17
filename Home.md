@@ -3,6 +3,7 @@
 ###Guides  
 [How to install](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-install-RttR)  
 [How to report bugs](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-Bugreport)   
+[How to translate the game](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-translate-the-game)   
 [How to edit fonts](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-edit-fonts)   
 [Guide to buildings](https://github.com/Return-To-The-Roots/s25client/wiki/Guide-to-Buildings)  
 [Guide on jobs and tools](https://github.com/Return-To-The-Roots/s25client/wiki/Jobs-and-Tools)  
