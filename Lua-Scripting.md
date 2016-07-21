@@ -55,10 +55,10 @@ Only meaningfull if `addonsAlL=false` and `addonsSome=true`: Return a list with 
 called at the start of the game, after the headquarters are placed. isFirstStart is true, if the game was just created and false for savegames
 
 **onSave(serializer)**  
-Called when the game is being saved. LUA data can be saved to the passed `Serializer` object
+Called when the game is being saved. LUA data can be saved to the passed `Serializer` object. Needs to return true on success or false on error.
 
 **onLoad(serializer)**  
-Called when the game is loaded (before onStart). LUA data can be loaded from the `Serializer` object in the same order they are saved (FIFO)
+Called when the game is loaded (before onStart). LUA data can be loaded from the `Serializer` object in the same order they are saved (FIFO). Needs to return true on success or false on error.
 
 **onOccupied(player_id, x, y)**  
 called every time a point on the map gets occupied by a player.
