@@ -165,6 +165,7 @@ NAT_AFRICANS, NAT_JAPANESE, NAT_ROMANS, NAT_VIKINGS, NAT_BABYLONIANS
 TM_NOTEAM, TM_RANDOMTEAM, TM_RANDOMTEAM2, TM_RANDOMTEAM3, TM_RANDOMTEAM4, TM_TEAM1, TM_TEAM2, TM_TEAM3, TM_TEAM4
 
 **GetColor()**  
+Return color index if found or player color. Color indices always have an alpha value.
 
 **IsHuman()**  
 
@@ -186,7 +187,8 @@ Reference: https://github.com/Return-To-The-Roots/s25client/blob/master/lua/LuaS
 
 **SetTeam(Team)**  
 
-**SetColor(olorIdx)**  
+**SetColor(color or colorIdx)**  
+Sets the players color by index or directly if its alpha value is not zero
 
 **Close()**  
 
