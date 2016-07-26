@@ -63,8 +63,8 @@ Called when the game is loaded (before onStart). LUA data can be loaded from the
 **onOccupied(player_id, x, y)**  
 called every time a point on the map gets occupied by a player.
 
-**onExplored(player_id, x, y)**  
-called every time a point on the map becomes visible for a player.
+**onExplored(player_id, x, y, owner)**  
+called every time a point on the map becomes visible for a player. The owner parameter contains the owner's player id, _nil_ means that there is no owner.
 
 **onGameFrame(gameframe_number)**  
 Gets called every game frame.
