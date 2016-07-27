@@ -97,7 +97,18 @@ You'll probably want to convert gold to iron ore, as this (on most maps) allows 
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
 
 ##Change metalworks behavior on zero
-PH  
+**Options**  
+* Produce random ware(default)(s2)  
+* produce nothing
+  
+**Default Informationtext**  
+Change the working behavior of metalworks if all sliders in the tools window are set to zero.   
+Produce random ware: S2-Default   
+Produce nothing: RttR-Default   
+  
+**Description**  
+This addon works best with the [Tool ordering](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#tool-ordering)  addon. If you set all tools to 0% and your ordered que is empty, the metalworks stops working and wont produce tools you may not need.   
+   
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
 
 ##Change the visibility of your ingame statistics
