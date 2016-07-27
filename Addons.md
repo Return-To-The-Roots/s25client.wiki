@@ -82,7 +82,18 @@ https://www.youtube.com/watch?v=bg8n7v9SXBU
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
 
 ## Change gold deposits
-PH  
+**Options**  
+* No Change(default)(s2)  
+* Remove gold completely   
+* Convert to iron ore   
+* Convert to coal   
+* Convert to granite   
+  
+**Default Informationtext**  
+You can remove gold resources completely or convert them into iron ore, coal or granite.   
+   
+You'll probably want to convert gold to iron ore, as this (on most maps) allows you to utilize the additional coal not needed for minting anymore.   
+    
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
 
 ##Change metalworks behavior on zero
