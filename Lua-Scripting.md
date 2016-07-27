@@ -48,7 +48,7 @@ Should return a map with string keys and bool values. If the bool is false, the 
 - aiNation, aiColor, aiTeam (all true): Change values of AI
 
 **getAllowedAddons()**   
-Only meaningfull if `addonsAlL=false` and `addonsSome=true`: Return a list with addonIds that the host can change
+Only meaningfull if `addonsAll=false` and `addonsSome=true`: Return a list with addonIds that the host can change
 
 ### Game:   
 **onStart(isFirstStart)**  
