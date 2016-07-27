@@ -112,16 +112,44 @@ This addon works best with the [Tool ordering](https://github.com/Return-To-The-
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
 
 ##Change the visibility of your ingame statistics
-PH  
+**Options**  
+* Everyone(default)(s2)  
+* Allies   
+* Nobody else but you   
+  
+**Default Informationtext**  
+Decides to whom your statistics are visible.   
+   
+"Allies" applies to team members as well as to allies by treaty.   
+  
+**Description**  
+For multiplayer games the statistics can tell quite a lot of information you may use to plan your strategie. With this addon you wont see any information about your enemy in the statistics window. For example you can't see if an enemy has less or more military strength than you.     
+   
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
 
 ##Custom build sequence
-PH  
+**Options**  
+* on
+* off(default)(s2)  
+  
+**Default Informationtext**  
+Allows every player to control whether building sites should be supplied in sequence of given order or in a definable sequence based on the building type.   
+   
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
 
 
 ##Disable Demolition of military buildings
-PH  
+**Options**  
+* Off(default)(s2)  
+* Active if attacked   
+* Active near frontiers   
+  
+**Default Informationtext**  
+Disable the demolition of military buildings under attack or near frontiers.   
+  
+**Description**  
+When "Active if attacked" is enabled, you can not destroy your own military building if it is currently under attack. Under attack means, that at least one soldier who currently attacks the building is alive. If "Active near frontiers" is enabled, you may only destroy your own military buildings if they are in the inland. Whether a building is in the inland or not is indicated by the indicator flag of the building. If it's completely white, it's in the inland.  
+   
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
 
 
