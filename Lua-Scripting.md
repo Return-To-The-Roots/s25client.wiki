@@ -75,7 +75,7 @@ Given resource (RES_IRON, RES_GOLD, RES_COAL, RES_GRANITE or RES_WATER) was foun
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#content)  
 
 ## Base functions (callable in settings and game):
-Reference: https://github.com/Return-To-The-Roots/s25client/blob/master/lua/LuaInterfaceBase.h
+Reference: https://github.com/Return-To-The-Roots/s25client/blob/master/src/lua/LuaInterfaceBase.h
 
 **rttr:Log(message)**  
 Log to console.
@@ -100,7 +100,7 @@ Note: Opening another message box before the first one was closed will close the
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#content)  
 
 ## Settings functions (callable in settings only):
-Reference: https://github.com/Return-To-The-Roots/s25client/blob/master/lua/LuaInterfaceSettings.h   
+Reference: https://github.com/Return-To-The-Roots/s25client/blob/master/src/lua/LuaInterfaceSettings.h   
 **Important: All functions can only be used by the host!**
 
 **rttr:GetPlayer(playerIdx)**  
@@ -123,7 +123,7 @@ Set the settings with a table of keys:
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#content)  
 
 ## Gamefunctions (callable in game only):
-Reference: https://github.com/Return-To-The-Roots/s25client/blob/master/lua/LuaInterfaceGame.h   
+Reference: https://github.com/Return-To-The-Roots/s25client/blob/master/src/lua/LuaInterfaceGame.h   
 **Important: All state-changing functions should be executed by all players at the same time (GF), or there will be asyncs!**
 
 **rttr:ClearResources()**  
@@ -154,7 +154,7 @@ Get the world object -> `LuaWorld`
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#content)  
 
 ## PlayerBase (functions available in settings and game):   
-Reference: https://github.com/Return-To-The-Roots/s25client/blob/master/lua/LuaPlayerBase.h   
+Reference: https://github.com/Return-To-The-Roots/s25client/blob/master/src/lua/LuaPlayerBase.h   
 
 **GetName()**  
 
@@ -181,7 +181,7 @@ Return color index if found or player color. Color indices always have an alpha 
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#content)  
 
 ## LuaServerPlayer (For settings):
-Reference: https://github.com/Return-To-The-Roots/s25client/blob/master/lua/LuaServerPlayer.h   
+Reference: https://github.com/Return-To-The-Roots/s25client/blob/master/src/lua/LuaServerPlayer.h   
 
 **SetNation(Nation)**  
 
@@ -197,7 +197,7 @@ Sets the players color by index or directly if its alpha value is not zero
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#content)  
 
 ## LuaPlayer (Ingame-player object):
-Reference: https://github.com/Return-To-The-Roots/s25client/blob/master/lua/LuaPlayer.h   
+Reference: https://github.com/Return-To-The-Roots/s25client/blob/master/src/lua/LuaPlayer.h   
 **player:EnableBuilding(type, notify)**  
 Enable the building specified for the player. If notify is true, the players gets a notification that the building is now available
 
@@ -242,7 +242,7 @@ Return x,y of the players HQ
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#content)  
 
 ##LuaWorld   
-Reference: https://github.com/Return-To-The-Roots/s25client/blob/master/lua/LuaWorld.h   
+Reference: https://github.com/Return-To-The-Roots/s25client/blob/master/src/lua/LuaWorld.h   
 
 **AddEnvObject(x, y, id, file = 0xFFFF)**  
 Adds new environment object. Only environment/static objects and empty space can be overwritten.
