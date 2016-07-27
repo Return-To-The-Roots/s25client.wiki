@@ -44,7 +44,7 @@ Enable AI Debugging Window
 (possible cheating)  
   
 **Description**  
-If you enable this addon, you can debug some AI functions, like current jobs the AI creates. This also allows you to check mountain resources.
+If you enable this addon, you can debug some AI functions, like current jobs the AI creates. This also allows you to check mountain resources.   
    
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
 
@@ -154,15 +154,39 @@ When "Active if attacked" is enabled, you can not destroy your own military buil
 
 
 ##Disable coins by default
-PH  
+**Options**  
+* on
+* off(default)(s2)  
+  
+**Default Informationtext**  
+Receiving coinds is disabled for military buildings by default.   
+   
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
 
 ##Enable battlefield promotions
-PH  
+**Options**  
+* on
+* off(default)(s2)  
+  
+**Default Informationtext**  
+Soldiers winning a fight increase in rank.  
+  
+**Description**  
+Every time a not max ranked soldiers kills an enemy, he will get a rank up.   
+   
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
 
 ##Enable charburner
-PH  
+**Options**  
+* on
+* off(default)(s2)  
+  
+**Default Informationtext**  
+Allows to build the charburner.  
+  
+**Description**  
+See [Charburner building](https://github.com/Return-To-The-Roots/s25client/wiki/Guide-to-Buildings#charburner-charburner--shovel) for more information.   
+   
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
 
 ##Exhaustible Wells
