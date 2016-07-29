@@ -256,7 +256,17 @@ file: 0xFFFF map_?_z.lst, 0-5 mis?bobs.lst
 size: 0 for hut, 1 for house, 2 for castle.
 
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#content)  
-  
+
+## Serializer
+The following methods are available. Remember that this is a FIFO structure, hence what is Pushed first needs to be Popped first.
+
+**PushInt(value)**   
+**PushBool(value)**   
+**PushString(value)**   
+**number PopInt()**   
+**true/false PopBool()**   
+**string PopString()**
+
 ## GD_*:  
 --> https://github.com/Return-To-The-Roots/s25client/blob/master/src/gameTypes/GoodTypes.h   
 GD_BEER  
