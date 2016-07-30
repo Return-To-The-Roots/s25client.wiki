@@ -176,7 +176,7 @@ Return color index if found or player color. Color indices always have an alpha 
 **IsFree()**  
 
 **GetAILevel()**  
-0: Dummy, 1-3 = Easy-Hard
+-1: Not an AI, 0: Dummy, 1-3 = Easy-Hard
 
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#content)  
 
