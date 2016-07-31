@@ -223,6 +223,9 @@ Add the specified people to the player's first warehouse. Keys must be `Job`s an
 **GetBuildingCount(building_type)**  
 Get number of buildings a player has of a given type.
 
+**GetBuildingSitesCount(building_type)**
+Get number of building sites a player has of a given type.
+
 **GetWareCount(ware_type)**  
 Get number of wares a player has of a given type.
 
