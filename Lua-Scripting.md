@@ -17,7 +17,13 @@ LUA scripts are loaded from pathtomap.lua for a map at pathtomap.swd. The game w
 The new LUA interface is object oriented. This means all RTTR entities are objects and hence functions must be invoked with `rttr:MyFunc()` instead of `rttr.MyFunc`.
 
 LUA scripts (can) contain 2 parts: One that is used during game creating (e.g. set resources, nations, fixed settings...) and one that runs during the game and reacts on events.
-  
+***
+There is 1 function every script must have:   
+**getRequiredLuaVersion()**   
+You need to implement this and return the major version your script works with.
+If it does not match the current version an error will be shown and the script will not be used.
+See rttr:GetVersion().
+
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#content)  
   
 ## Events:  
@@ -76,6 +82,9 @@ Given resource (RES_IRON, RES_GOLD, RES_COAL, RES_GRANITE or RES_WATER) was foun
 
 ## Base functions (callable in settings and game):
 Reference: https://github.com/Return-To-The-Roots/s25client/blob/master/src/lua/LuaInterfaceBase.h
+
+**rttr:GetVersion()**   
+Get the current major and minor version as a pair. Changes to the major version reflect breaking changes that are expected to cause errors in existing scripts. Minor version changes only add new features. The current version is 1.0.
 
 **rttr:Log(message)**  
 Log to console.
