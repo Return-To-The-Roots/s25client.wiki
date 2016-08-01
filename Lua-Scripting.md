@@ -197,9 +197,10 @@ Reference: https://github.com/Return-To-The-Roots/s25client/blob/master/src/lua/
 **SetTeam(Team)**  
 
 **SetColor(color or colorIdx)**  
-Sets the players color by index or directly if its alpha value is not zero
+Sets the players color by index or directly if its alpha value is not zero. Duplicate color values are possible, so you have to ensure unique colors if you want them!
 
 **Close()**  
+Closes a spot kicking any player or AI there.
 
 **SetAI(level)**  
 
