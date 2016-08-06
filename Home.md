@@ -15,8 +15,8 @@
 [Changed mechanics](https://github.com/Return-To-The-Roots/s25client/wiki/Mechanic-changes)  
 
 ###Documentation  
-[Map File Format](https://github.com/Return-To-The-Roots/s25client/wiki/Map-File-Format#map-file-format)
-[Other File Formats](https://github.com/Return-To-The-Roots/s25client/wiki/Other-File-Formats#other-file-formats)
+[Map File Format](https://github.com/Return-To-The-Roots/s25client/wiki/Map-File-Format#map-file-format)  
+[Other File Formats](https://github.com/Return-To-The-Roots/s25client/wiki/Other-File-Formats#other-file-formats)  
    
 ###Bugs  
 [Asyncs](https://github.com/Return-To-The-Roots/s25client/wiki/Async---What-is-that-and-how-to-help-fixing-it%3F)   
