@@ -147,6 +147,7 @@ Send message to player (-1 for all players).
 **rttr:MissionStatement(player, title, message)**  
 Send mission statement to player:
 rttr:MissionStatement(0, "Diary", "Forth day\n\n\nThere are " .. rttr:GetPlayerCount() .. " players.")
+_Not saved in savegame!_
 
 **rttr:PostMessage(player, message)**  
 Send post message to player.
@@ -209,14 +210,18 @@ Closes a spot kicking any player or AI there.
 ## LuaPlayer (Ingame-player object):
 Reference: https://github.com/Return-To-The-Roots/s25client/blob/master/src/lua/LuaPlayer.h   
 **player:EnableBuilding(type, notify)**  
-Enable the building specified for the player. If notify is true, the players gets a notification that the building is now available
+Enable the building specified for the player. If notify is true, the players gets a notification that the building is now available.   
+_Not saved in savegame!_
 
 **DisableBuilding(type)**  
 Disable the building for the player
+_Not saved in savegame!_
 
-**EnableAllBuildings()**  
+**EnableAllBuildings()**
+_Not saved in savegame!_  
 
 **DisableAllBuildings()**  
+_Not saved in savegame!_
 
 **SetRestrictedArea(x1,y1, ...)**  
 Restrict the area a player may have territory in. If called without any x/y-values, the restrictions are lifted. Otherwise, the coordinates specify one or multiple polygons the player may have territory in (replacing older restrictions). A polygon inside a polygon will create a hole in it. To specify multiple polygons, start with a 0,0-pair followed by the first polygon, another 0,0-pair, the second polygon etc. and a final 0,0-pair at the end. For multiple polygons, each polygons first point has to be repeated at the end of it.  
