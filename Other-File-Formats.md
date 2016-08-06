@@ -1,2 +1,4 @@
 # Other File Formats (WIP)  
-Please consult [libsiedler2](https://github.com/Return-To-The-Roots/libsiedler2/)'s sourcecode for reading ".lst" and etc files.
+Please consult [Siedler II - Dateiformate](http://www.siedler25.org/formate/single.shtml) for reading ".lst" and etc files.
+
+**TODO: please transfer those formats into this WIKI. Thank You!**
