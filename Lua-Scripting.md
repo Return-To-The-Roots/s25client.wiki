@@ -276,7 +276,7 @@ file: 0xFFFF map_?_z.lst, 0-5 mis?bobs.lst
 Adds new static object. Only environment/static objects and empty space can be overwritten.
 id: id in file
 file: 0xFFFF map_?_z.lst, 0-5 mis?bobs.lst
-size: 0 for hut, 1 for house, 2 for castle.
+size: 0: Block nothing (destructible), 1: Block single spot, 2: Block spots like castle-sized buildings
 
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#content)  
 
