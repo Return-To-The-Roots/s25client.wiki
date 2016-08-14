@@ -121,6 +121,9 @@ Change an addon
 **rttr:ResetAddons()**   
 Set all addons to S2 defaults
 
+**rttr:ResetGameSettings()**   
+Set all settings and addons to their defaults. Note: Exploration is currently FoW. Will be classic later.
+
 **rttr:SetGameSettings(settings)**   
 Set the settings with a table of keys:   
 - speed: GS_VERYSLOW, GS_SLOW, GS_NORMAL, GS_FAST, GS_VERYFAST
