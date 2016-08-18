@@ -100,11 +100,11 @@ unsigned number (0-based!)
 
 **rttr:MsgBox(title, message, isError = false)**  
 Show a message box to the current user. isError is used to show a red or green icon.   
-Note: Opening another message box before the first one was closed will close the first
+Note: You can have multiple message boxes opened. First one will be on top till closed
 
 **rttr:MsgBoxEx(title, message, iconFile, iconIdx[, iconX, iconY])**  
 Show a message box to the current user. `iconIdx` is the index into `iconFile` (name w/o extension) of the icon to use. The file must be loaded at this point! (Safe use "io")   
-Note: Opening another message box before the first one was closed will close the first
+Note: You can have multiple message boxes opened. First one will be on top till closed
 
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#content)  
 
@@ -150,6 +150,7 @@ Send message to player (-1 for all players).
 **rttr:MissionStatement(player, title, message)**  
 Send mission statement to player:
 rttr:MissionStatement(0, "Diary", "Forth day\n\n\nThere are " .. rttr:GetPlayerCount() .. " players.")
+Note: You can have multiple message boxes opened. First one will be on top till closed
 _Not saved in savegame!_
 
 **rttr:PostMessage(player, message)**  
