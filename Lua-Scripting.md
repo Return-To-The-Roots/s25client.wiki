@@ -99,11 +99,11 @@ unsigned number
 unsigned number (0-based!)
 
 **rttr:MsgBox(title, message, isError = false)**  
-Show a message box to the current user. isError is used to show a red or green icon.   
+Show a message box to the current user. isError is used to show a red or green icon. Scrollbar will be shown for long text.   
 Note: You can have multiple message boxes opened. First one will be on top till closed
 
 **rttr:MsgBoxEx(title, message, iconFile, iconIdx[, iconX, iconY])**  
-Show a message box to the current user. `iconIdx` is the index into `iconFile` (name w/o extension) of the icon to use. The file must be loaded at this point! (Safe use "io")   
+Show a message box to the current user. `iconIdx` is the index into `iconFile` (name w/o extension) of the icon to use. The file must be loaded at this point! (Safe use "io"). The window is automatically adjusted to fit the image. The text is moved, if possible, otherwise it is drawn over the image. Place the image at the border if you don't want this.  
 Note: You can have multiple message boxes opened. First one will be on top till closed
 
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#content)  
