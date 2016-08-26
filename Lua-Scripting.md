@@ -8,6 +8,7 @@
 [BLD_*](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#bld_)  
 [JOB_*](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#job_)  
 [RES_*](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#res_)  
+[SPEC_*](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#spec_)  
 [Example](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#example)  
 [Videos](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#videos)  
 
@@ -263,8 +264,11 @@ Ignored, if player is not the host (returns always true)
 **ModifyHQ(isTent)**  
 Set whether the players HQ is shown as a tent (1) or not (0)
 
-**GetHQPos()**
+**GetHQPos()**  
 Return x,y of the players HQ
+
+**Surrender(destroyBuildings)**  
+Let the player give up either keeping its buildings or destroying them. Can be called multiple times e.g. to destroy buildings later.
 
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#content)  
 
@@ -281,6 +285,9 @@ Adds new static object. Only environment/static objects and empty space can be o
 id: id in file
 file: 0xFFFF map_?_z.lst, 0-5 mis?bobs.lst
 size: 0: Block nothing (destructible), 1: Block single spot, 2: Block spots like castle-sized buildings
+
+**AddAnimal(x, y, species)**  
+Adds an animal. If the terrain is unsuitable the animal will die soon. Species must be a `SPEC_*` constant
 
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#content)  
 
@@ -413,6 +420,19 @@ RES_GOLD
 RES_COAL        
 RES_GRANITE        
 RES_WATER        
+
+[Back](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#content)  
+  
+## SPEC_*:  
+--> https://github.com/Return-To-The-Roots/s25client/blob/master/src/gameTypes/AnimalTypes.h        
+SPEC_POLARBEAR  
+SPEC_RABBITWHITE  
+SPEC_RABBITGREY  
+SPEC_FOX  
+SPEC_STAG  
+SPEC_DEER  
+SPEC_DUCK  
+SPEC_SHEEP  
 
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#content)  
   
