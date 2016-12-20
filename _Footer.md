@@ -1,1 +1,0 @@
-Copyright © 2005-2006 Settlers Freaks 
