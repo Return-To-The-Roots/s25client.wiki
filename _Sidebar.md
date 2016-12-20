@@ -1,0 +1,25 @@
+###Guides  
+[How to install](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-install-RttR)  
+[How to report bugs](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-Bugreport)   
+[How to translate the game](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-translate-the-game)   
+[How to edit fonts](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-edit-fonts)   
+[Guide to buildings](https://github.com/Return-To-The-Roots/s25client/wiki/Guide-to-Buildings)  
+[Guide on jobs and tools](https://github.com/Return-To-The-Roots/s25client/wiki/Jobs-and-Tools)  
+[Coding Guide](https://github.com/Return-To-The-Roots/s25client/wiki/Coding-conventions)   
+[FAQ Compiling](https://github.com/Return-To-The-Roots/s25client/wiki/%5BFAQ%5D-Compiling)
+  
+###Additions  
+[Addons](https://github.com/Return-To-The-Roots/s25client/wiki/Addons)  
+[Changed mechanics](https://github.com/Return-To-The-Roots/s25client/wiki/Mechanic-changes)  
+
+###Documentation  
+[Map File Format](https://github.com/Return-To-The-Roots/s25client/wiki/Map-File-Format#map-file-format)  
+[Other File Formats](https://github.com/Return-To-The-Roots/s25client/wiki/Other-File-Formats#other-file-formats)  
+   
+###Bugs  
+[Asyncs](https://github.com/Return-To-The-Roots/s25client/wiki/Async---What-is-that-and-how-to-help-fixing-it%3F)   
+[Testing](https://github.com/Return-To-The-Roots/s25client/wiki/Testing)
+
+###Mapping  
+[Map Editor](https://github.com/Return-To-The-Roots/s25client/wiki/Map-Editor)  
+[Lua Scripting](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting)  
