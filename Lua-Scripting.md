@@ -52,8 +52,12 @@ Should return a map with string keys and bool values. If the bool is false, the 
 - addonsSome(false): Can only change addons in list returned by `getAllowedAddons`
 - swapping(false): Swap places
 - playerState(false): Change player slots (add/change AI, ...)
-- aiNation, aiColor, aiTeam (all true): Change values of AI
-
+- aiNation, aiColor, aiTeam (all true): Change values of AI  
+```lua
+function getAllowedChanges()    
+    return { ["general"] = true}    
+end   
+```   
 **getAllowedAddons()**   
 Only meaningfull if `addonsAll=false` and `addonsSome=true`: Return a list with addonIds that the host can change
 
