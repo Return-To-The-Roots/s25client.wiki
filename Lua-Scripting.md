@@ -277,7 +277,7 @@ Let the player give up either keeping its buildings or destroying them. Can be c
 
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#content)  
 
-##LuaWorld   
+## LuaWorld   
 Reference: https://github.com/Return-To-The-Roots/s25client/blob/master/src/lua/LuaWorld.h   
 
 **AddEnvObject(x, y, id, file = 0xFFFF)**  
