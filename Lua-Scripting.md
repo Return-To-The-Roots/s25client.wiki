@@ -158,7 +158,7 @@ rttr:MissionStatement(0, "Diary", "Forth day\n\n\nThere are " .. rttr:GetPlayerC
 Note: You can have multiple message boxes opened. First one will be on top till closed
 _Not saved in savegame!_
 
-**void MissionStatementWithImg(playerIdx, title, msg, imgIdx)**
+**rttr:MissionStatementWithImg(playerIdx, title, msg, imgIdx)**
 
 **rttr:PostMessage(player, message)**  
 Send post message to player.
