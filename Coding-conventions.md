@@ -1,7 +1,6 @@
 # Compilation
 
 - Read the README.md in the repository root for instructions on how to compile on Linux, Windows/Visual Studio, ...
-- 64Bit compilation on MSVC is currently not supported
 - Compilation **MUST** finish without any warnings
 
 # Testing / Bug fixing
@@ -18,6 +17,14 @@
 - Member variables: Suffix "\_" (e.g. `myMember_`)
 - Do not shadow variables (e.g. using the name of a member as a parameter)
 - Use imperative for setters and question-style for getters e.g. `LieSomewhere`, `Carry`, `Burn` and `IsLying`, `IsValid`, `CanChange`
+
+# Locals / String encoding / Paths / UTF8
+
+- All strings (`std::string`) used in the program **must** be encoded in UTF8. Conversion from different encodings must be done on reading/writing ONLY. Use the helper functions in libUtil (`ucString.h` or `utf8.h`)
+- Filepaths/Folderpaths must be stored in `bfs::path` variables
+- 'Filepath' means a complete path whereas 'Filename' is just the name itself
+- Use `bfs` function for all file system operations
+- Note: 'bfs::path::string()` returns an UTF8 encoded string already. No need to use conversions there (see https://github.com/Return-To-The-Roots/s25client/pull/645)
 
 # General
 
