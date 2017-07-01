@@ -15,6 +15,7 @@
 [Changed mechanics](https://github.com/Return-To-The-Roots/s25client/wiki/Mechanic-changes)  
 
 ### Documentation  
+[Folder structure and RTTR_*DIR config variables](https://github.com/Return-To-The-Roots/s25client/wiki/Folder-structure-and-RTTR_*DIR-config-variables)  
 [Map File Format](https://github.com/Return-To-The-Roots/s25client/wiki/Map-File-Format#map-file-format)  
 [Other File Formats](https://github.com/Return-To-The-Roots/s25client/wiki/Other-File-Formats#other-file-formats)  
    
