@@ -23,11 +23,11 @@ CMake defines some variables (except for windows) which are then transferred as 
 On windows most of them are basically "." so they are all in the same folder.
 
 ## Prefix path
-All of them are relative to a path prefix which is usually the installation directory (e.g. `CMAKE_INSTALL_PREFIX` possibly with `DESTDIR` prefixed itself). As it is always possible to find the full path to the executable being run we can remove `RTTR_BINDIR` from that to get this prefix path.
-Optionally it is possible to overwrite this prefix path by setting the **environment variable `RTTR_PREFIX_DIR`** before starting the program.
+All of them are relative to a path prefix which is usually the installation directory (e.g. `CMAKE_INSTALL_PREFIX` possibly with `DESTDIR` prefixed itself). As it is always possible to find the full path to the executable being run we can remove `RTTR_BINDIR` from that to get this prefix path.  
+Optionally it is possible to overwrite this prefix path by setting the **environment variable `RTTR_PREFIX_DIR`** before starting the program.  
 Having found (or set) the prefix path, the program treats all directories (`RTTR_*DIR`) relative to that.
 Note that the prefix path on linux is usually `/` or `/usr`.
 
 ## Limitations
-There are examples (especially involving symlinks) where the detection of the prefix path may fail. In this case one can set the environment variable manually.
+There are examples (especially involving symlinks) where the detection of the prefix path may fail. In this case one can set the environment variable manually.  
 Note that no absolute paths are used as our main goal is to provide archives for easy installation and use. Using absolute path would make it impossible to e.g. move rttr to from `/bin` etc. to `/usr/bin` etc.
