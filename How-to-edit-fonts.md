@@ -1,4 +1,4 @@
-#Editing fonts is easy
+# Editing fonts is easy
 
 1. Download the `lstpacker.exe` from https://github.com/Return-To-The-Roots/libsiedler2/blob/master/test/lstpacker.exe to create and extract lst-files.
 1. Put it next to the `GFX` folder of S2
