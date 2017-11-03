@@ -152,14 +152,12 @@ Return the current game frame number.
 **rttr:Chat(player, message)**  
 Send message to player (-1 for all players).
 
-**rttr:MissionStatement(player, title, message)**  
-Send mission statement to player, pauses the game in single player:
-rttr:MissionStatement(0, "Diary", "Forth day\n\n\nThere are " .. rttr:GetPlayerCount() .. " players.")
+**rttr:MissionStatement(player, title, message, imgIdx = IM_SWORDSMAN, pause = true)**  
+Send mission statement to player, pauses the game in single player if pause is set.   
+Possible images: `IM_NONE, IM_SWORDSMAN, IM_READER, IM_RIDER, IM_AVATAR1-IM_AVATAR12` (see [iwMissionStatement](https://github.com/Return-To-The-Roots/s25client/blob/master/src/ingameWindows/iwMissionStatement.h#L28))   
+rttr:MissionStatement(0, "Diary", "Forth day\n\n\nThere are " .. rttr:GetPlayerCount() .. " players.")   
 Note: You can have multiple message boxes opened. First one will be on top till closed
 _Not saved in savegame!_
-
-**rttr:MissionStatementWithImg(playerIdx, title, msg, imgIdx)**  
-Enhanced version that allows to change the image, also pauses the game in single player. Possible values: `IM_NONE, IM_SWORDSMAN, IM_READER, IM_RIDER, IM_AVATAR1-IM_AVATAR12` (see [iwMissionStatement](https://github.com/Return-To-The-Roots/s25client/blob/master/src/ingameWindows/iwMissionStatement.h#L28))
 
 **rttr:PostMessage(player, message)**  
 Send post message to player.
