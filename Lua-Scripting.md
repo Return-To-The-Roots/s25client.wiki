@@ -158,7 +158,8 @@ rttr:MissionStatement(0, "Diary", "Forth day\n\n\nThere are " .. rttr:GetPlayerC
 Note: You can have multiple message boxes opened. First one will be on top till closed
 _Not saved in savegame!_
 
-**rttr:MissionStatementWithImg(playerIdx, title, msg, imgIdx)**
+**rttr:MissionStatementWithImg(playerIdx, title, msg, imgIdx)**  
+Enhanced version that allows to change the image. Possible values: `IM_NONE, IM_SWORDSMAN, IM_READER, IM_RIDER, IM_AVATAR1-IM_AVATAR12` (see [iwMissionStatement](https://github.com/Return-To-The-Roots/s25client/blob/master/src/ingameWindows/iwMissionStatement.h#L28))
 
 **rttr:PostMessage(player, message)**  
 Send post message to player.
