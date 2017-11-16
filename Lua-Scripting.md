@@ -97,7 +97,7 @@ Log to console.
 **rttr:IsHost()**  
 True/false
 
-**rttr:GetPlayerCount()**  
+**rttr:GetNumPlayers()**  
 unsigned number
 
 **rttr:GetLocalPlayerIdx()**  
@@ -155,7 +155,7 @@ Send message to player (-1 for all players).
 **rttr:MissionStatement(player, title, message, imgIdx = IM_SWORDSMAN, pause = true)**  
 Send mission statement to player, pauses the game in single player if pause is set.   
 Possible images: `IM_NONE, IM_SWORDSMAN, IM_READER, IM_RIDER, IM_AVATAR1-IM_AVATAR12` (see [iwMissionStatement](https://github.com/Return-To-The-Roots/s25client/blob/master/src/ingameWindows/iwMissionStatement.h#L28))   
-rttr:MissionStatement(0, "Diary", "Forth day\n\n\nThere are " .. rttr:GetPlayerCount() .. " players.")   
+rttr:MissionStatement(0, "Diary", "Forth day\n\n\nThere are " .. rttr:GetNumPlayers() .. " players.")   
 Note: You can have multiple message boxes opened. First one will be on top till closed
 _Not saved in savegame!_
 
@@ -251,16 +251,16 @@ Add the specified goods to the players first warehouse. Keys must be `GoodType`s
 **AddPeople(peopleMap)**  
 Add the specified people to the player's first warehouse. Keys must be `Job`s and values unsigned numbers
 
-**GetBuildingCount(building_type)**  
+**GetNumBuildings(building_type)**  
 Get number of buildings a player has of a given type.
 
-**GetBuildingSitesCount(building_type)**
+**GetNumBuildingSites(building_type)**
 Get number of building sites a player has of a given type.
 
-**GetWareCount(ware_type)**  
+**GetNumWares(ware_type)**  
 Get number of wares a player has of a given type.
 
-**GetPeopleCount(job_type)**  
+**GetNumPeople(job_type)**  
 Get number of people a player has with a given job.
 
 **AIConstructionOrder(x,y,buildingtype)**  
@@ -461,9 +461,9 @@ SPEC_SHEEP
         -- every 100 gf...
         if no % 100 == 0 then
             -- for all players..
-            for player = 1, rttr:GetPlayerCount() do
+            for player = 1, rttr:GetNumPlayers() do
                 pl = rttr:GetPlayer(player - 1)
-                rttr:Chat(0xFFFFFFFF, "[Player "..pl:GetName().." @GF "..rttr:GetGF().."] helpers: "..pl:GetPeopleCount(JOB_HELPER)..", wells: "..pl:GetBuildingCount(BLD_WELL)..", water: "..pl:GetWareCount(GD_WATER))
+                rttr:Chat(0xFFFFFFFF, "[Player "..pl:GetName().." @GF "..rttr:GetGF().."] helpers: "..pl:GetNumPeople(JOB_HELPER)..", wells: "..pl:GetNumBuildings(BLD_WELL)..", water: "..pl:GetNumWares(GD_WATER))
             end
         end
     end
