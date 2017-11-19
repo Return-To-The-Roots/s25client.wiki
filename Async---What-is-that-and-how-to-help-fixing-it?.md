@@ -4,15 +4,16 @@
 
 ## What is that?
 
-In order to understand what an _Async_ is and why it poses a problem for the game you have to understand how the game works: Each player runs the simulation of the game at their local computer and makes inputs like building a road or attack another player. If you play alone, everything is fine, but if you play with other players their computers also have to know that, for example, you build a road on your computer. As it would be too much data to transfer if the whole state of the game would be constantly transmitted, only the given commands are exchanged between each client. Everything else can be computed from these inputs. This only works if each client obtains the same result for the same inputs. Due to programming errors this might not be the case. This means that two players see different results of the same action. For example, one player attacks another (this command is transmitted), but the attacked player's computer ..... TODO
+In order to understand what an _Async_ is and why it poses a problem for the game you have to understand how the game works: Each player runs the simulation of the game at their local computer and makes inputs like building a road or attack another player. If you play alone, everything is fine, but if you play with other players their computers also have to know that, for example, you build a road on your computer. As it would be too much data to transfer if the whole state of the game would be constantly transmitted, only the given commands are exchanged between each client. Everything else can be computed from these inputs. This only works if each client obtains the same result for the same inputs. Due to programming errors this might not be the case. This means that two players see different results of the same action. For example, you enable production for a building and due to a race condition on player As computer the donkey picks up the ware and for player Bs computer the carrier picks it up. In the long run this will lead to different behaviour on both PCs e.g. if the carrier is then required elsewhere and on 1 PC he is available and on the other he is not. Think of the wings of the butterfly that cause a storm on the other end of the earth.
 
 ## How to help fixing it?
 
-If you encounter an async state in the game you will be immediately notified and the game is stopped. The hosting player will TODO
+If you encounter an async state in the game you will be immediately notified and the game is stopped. Each player will now have a savegame `async_<timestamp>.sav` and a log `async_<timestamp>Player.log` in his SAVE and LOGS folders. Additionally the server will have an `async_<timestamp>Server.log`.   
+What you can do now
 
-* async logs+savegame
-* try to reproduce with minimal (better: no) interaction required
-* [report](https://github.com/Return-To-The-Roots/s25client/issues/new)
+* [Optionally] Try to reproduce with minimal (better: no) interaction required, e.g. by starting from an earlier save and redoing the same actions or not doing anything at all to see if this changes anything. Any bit of information helps us to fix this faster!
+* Gather async logs, savegame and replay at least from server, better from all players (especially the replays!)
+* [Report](https://github.com/Return-To-The-Roots/s25client/issues/new) with as much information as possible (version, OS, actions, ...)
 
 
 
