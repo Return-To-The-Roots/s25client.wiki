@@ -18,6 +18,7 @@
 [Folder structure and RTTR_*DIR config variables](https://github.com/Return-To-The-Roots/s25client/wiki/Folder-structure-and-RTTR_*DIR-config-variables)  
 [Map File Format](https://github.com/Return-To-The-Roots/s25client/wiki/Map-File-Format#map-file-format)  
 [Other File Formats](https://github.com/Return-To-The-Roots/s25client/wiki/Other-File-Formats#other-file-formats)  
+[Networking model](https://github.com/Return-To-The-Roots/s25client/wiki/Networking-model)
    
 ### Bugs  
 [Asyncs](https://github.com/Return-To-The-Roots/s25client/wiki/Async---What-is-that-and-how-to-help-fixing-it%3F)   
