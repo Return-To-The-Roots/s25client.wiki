@@ -34,4 +34,4 @@ Putting this together:
 - Commands sent in NWF n are execute in NWF n + m, where m is the *command delay* which is fixed for the whole game
 - There can never be more than m pending commands from any player (The maximum amount is right before executing our NWF n. We have not yet send the commands for NWF n + m, so no one can execute NWF n + m. So we have commands n, n+1, ... n + m - 1)
 - For the start the server must send the current GF which is the first NWF
-- Each client must reply with m empty commands (for the start NWF and past NWFs that never got executed)
+- Each client must reply with an empty command for the start NWF and the server must send `m - 1` empty commands for all players for the past NWFs that never got executed along with the confirmations
