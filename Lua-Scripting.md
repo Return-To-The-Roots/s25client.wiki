@@ -242,6 +242,9 @@ Notes:
 2. RTTR/S2 uses a triangle-based grid. This may cause surprises when using this function as you cannot easily describe a "real" rectangle. Generally consider the border area as a "maybe" unless you tested it exactly.
 3. The current implementation uses the crossing-count method described [here](http://geomalgorithms.com/a03-_inclusion.html). But it assumes a rectangle grid, so every 2nd row is shifted by half a triangle for the means of the algorithm.
 
+**IsInRestrictedArea(x, y)**   
+Return true if (x,y) is in the restricted area
+
 **ClearResources()**   
 Remove all wares and workers from all warehouses
 
@@ -269,6 +272,9 @@ Ignored, if player is not the host (returns always true)
   
 **ModifyHQ(isTent)**  
 Set whether the players HQ is shown as a tent (1) or not (0)
+
+**IsDefeated()**  
+Return true if the player is defeated
 
 **GetHQPos()**  
 Return x,y of the players HQ
