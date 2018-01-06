@@ -82,6 +82,16 @@ Gets called every game frame.
 
 **onResourceFound(player_id, x, y, type, quantity)**  
 Given resource (RES_IRON, RES_GOLD, RES_COAL, RES_GRANITE or RES_WATER) was found at x,y.  
+
+**onCancelPactRequest(pactType, fromPlayer, toPlayer)**  
+Called when fromPlayer requests to cancel a pact. Return false to decline.  
+
+**onSuggestPact(PactType, suggestedByPlayerId, targetPlayerId, duration)**   
+Player suggests a pact. Return true to accept or false to decline
+
+**onPactCanceled(PactType, canceledByPlayerId, targetPlayerId)**   
+
+**onPactCreated(PactType, suggestedByPlayerId, targetPlayerId, duration)**   
   
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#content)  
 
@@ -216,6 +226,8 @@ Closes a spot kicking any player or AI there.
 
 **SetAI(level)**  
 
+**SetName(name)**  
+
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#content)  
 
 ## LuaPlayer (Ingame-player object):
@@ -275,6 +287,14 @@ Set whether the players HQ is shown as a tent (1) or not (0)
 
 **IsDefeated()**  
 Return true if the player is defeated
+
+**IsAlly(otherPlayerId)**  
+
+**IsAttackable(otherPlayerId)**  
+
+**SuggestPact(otherPlayerId, PactType, duration)**  
+
+**CancelPact(PactType, otherPlayerId)**  
 
 **GetHQPos()**  
 Return x,y of the players HQ
@@ -445,6 +465,11 @@ SPEC_STAG
 SPEC_DEER  
 SPEC_DUCK  
 SPEC_SHEEP  
+
+## Pacts:   
+NON_AGGRESSION_PACT   
+TREATY_OF_ALLIANCE   
+DURATION_INFINITE
 
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#content)  
   
