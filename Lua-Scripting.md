@@ -84,10 +84,10 @@ Gets called every game frame.
 Given resource (RES_IRON, RES_GOLD, RES_COAL, RES_GRANITE or RES_WATER) was found at x,y.  
 
 **onCancelPactRequest(pactType, fromPlayer, toPlayer)**  
-Called when fromPlayer requests to cancel a pact. Return false to decline.  
+Only called for AI. Called when fromPlayer requests to cancel a pact. Return false to decline.  
 
 **onSuggestPact(PactType, suggestedByPlayerId, targetPlayerId, duration)**   
-Player suggests a pact. Return true to accept or false to decline
+Only called for AI. Player suggests a pact. Return true to accept or false to decline
 
 **onPactCanceled(PactType, canceledByPlayerId, targetPlayerId)**   
 
