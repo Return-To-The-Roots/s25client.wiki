@@ -3,7 +3,7 @@ This guide was taken from [settlers2.net](http://settlers2.net/the-settlers-2/gu
 A regular Worker becomes a specialist worker if there is a required tool available. The specialist for each building is contained within parantheses as is the tool required by the specialist.  
 
 # Huts 
-![] (http://settlers2.net/guide/huts.png)  
+![](http://settlers2.net/guide/huts.png)  
 The smallest buildings which can be built almost everywhere except mountains, snow, swamps and lava (as much as that might suprise you!).  
 ## Woodcutter (Woodcutter / Axe)
 ![](http://settlers2.net/guide/hut/woodcutter.png)  
