@@ -96,7 +96,7 @@ You'll probably want to convert gold to iron ore, as this (on most maps) allows 
     
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
 
-##Change metalworks behavior on zero
+## Change metalworks behavior on zero
 **Options**  
 * Produce random ware(default)(s2)  
 * produce nothing
@@ -111,7 +111,7 @@ This addon works best with the [Tool ordering](https://github.com/Return-To-The-
    
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
 
-##Change the visibility of your ingame statistics
+## Change the visibility of your ingame statistics
 **Options**  
 * Everyone(default)(s2)  
 * Allies   
@@ -138,7 +138,7 @@ Allows every player to control whether building sites should be supplied in sequ
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#content)
 
 
-##Disable Demolition of military buildings
+## Disable Demolition of military buildings
 **Options**  
 * Off(default)(s2)  
 * Active if attacked   
