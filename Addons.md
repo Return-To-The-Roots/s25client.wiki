@@ -1,4 +1,4 @@
-#Content
+# Content
 * [AI Debugging Window](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#ai-debugging-window)  
 * [Adjust military strength](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#adjust-military-strength)  
 * [Change defender bahavior](https://github.com/Return-To-The-Roots/s25client/wiki/Addons#change-defender-bahavior)  
