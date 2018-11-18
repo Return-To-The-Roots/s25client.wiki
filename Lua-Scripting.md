@@ -370,7 +370,7 @@ GD_HAM
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#content)  
   
 ## BLD_*:  
---> https://github.com/Return-To-The-Roots/s25client/blob/master/src/gameTypes/BuildingTypes.h   
+--> https://github.com/Return-To-The-Roots/s25client/blob/master/src/gameTypes/BuildingType.h  
 BLD_HEADQUARTERS  
 BLD_BARRACKS       
 BLD_GUARDHOUSE    
@@ -473,7 +473,7 @@ DURATION_INFINITE
 
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#content)  
   
-##Example:
+## Example:
     -- start callback, called after everything is set up  
     function onStart(isFirstStart)  
         if(not isFirstStart) then
