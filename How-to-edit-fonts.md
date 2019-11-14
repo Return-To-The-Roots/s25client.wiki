@@ -1,6 +1,6 @@
 # Editing fonts is easy
 
-1. Download the `lstpacker.exe` from https://github.com/Return-To-The-Roots/libsiedler2/blob/master/test/lstpacker.exe to create and extract lst-files.
+1. Download the `lstpacker.exe` from https://github.com/Return-To-The-Roots/libsiedler2/releases/tag/v1.0.0 to create and extract lst-files.
 1. Put it next to the `GFX` folder of S2
 2. Now start with the existing font. It can be found in `RTTR/LSTS/OUTLINE_FONTS.LST`. Just drag it on `lstpacker.exe` 
 to unpack it. It will create a folder named `OUTLINE_FONTS.LST` with 3 subfolders: On for each font-type. There are 3 by now: Small, Normal and Large (0, 1 and 2 respectively)   
