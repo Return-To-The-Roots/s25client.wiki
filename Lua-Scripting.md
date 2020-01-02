@@ -96,7 +96,7 @@ Only called for AI. Player suggests a pact. Return true to accept or false to de
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#content)  
 
 ## Base functions (callable in settings and game):
-Reference: https://github.com/Return-To-The-Roots/s25client/blob/master/src/lua/LuaInterfaceBase.h
+Reference: https://github.com/Return-To-The-Roots/s25client/blob/master/libs/libGamedata/lua/LuaInterfaceBase.cpp
 
 **rttr:GetVersion()**   
 Get the current major and minor version as a pair. Changes to the major version reflect breaking changes that are expected to cause errors in existing scripts. Minor version changes only add new features. The current version is 1.0.
@@ -122,7 +122,33 @@ Show a message box to the current user. `iconIdx` is the index into `iconFile` (
 Note: You can have multiple message boxes opened. First one will be on top till closed   
 Note: You can not do any action until the window is closed   
 Note: You should use an offset as 0:0 leads to a graphic that is drawn in the upper left over the border (16,24 recommended)  
-
+   
+**rttr:RegisterTranslations(translations)**   
+To register translations for multilanguage scripts this function can be used. You can pass a table containing languages as keys. A Language can be registered as following:
+```lua
+rttr:RegisterTranslations(
+{ 
+    en_GB = 
+    { 
+        World   = 'Hello World',
+        Message = 'Have a nice day'
+    },
+    de =
+    {
+        World   = 'Hallo Welt',
+        Message = 'Hab einen schönen Tag'
+    }
+}
+```
+In order to retrieve the Value, you simply use the following call:
+```lua
+_('World')
+```
+In this example,   
+* If the client language is english, `Hello World` is returned   
+* If the client language is german, `Hallo Welt` is returned   
+* If the client language is czech (or any other than english or german), the key is returned, in this case `world`   
+   
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#content)  
 
 ## Settings functions (callable in settings only):
