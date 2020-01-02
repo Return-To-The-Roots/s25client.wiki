@@ -321,7 +321,7 @@ file: 0xFFFF map_?_z.lst, 0-5 mis?bobs.lst
 size: 0: Block nothing (destructible), 1: Block single spot, 2: Block spots like castle-sized buildings
 
 **AddAnimal(x, y, species)**  
-Adds an animal. If the terrain is unsuitable the animal will die soon. Species must be a `SPEC_*` constant
+Adds an animal. If the terrain is unsuitable the animal will die soon. Species must be a [SPEC_*](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#spec_) constant
 ```lua
 rttr:GetWorld():AddAnimal(41, 44, SPEC_DUCK)
 ```   
@@ -461,7 +461,7 @@ RES_WATER
 [Back](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#content)  
   
 ## SPEC_*:  
---> https://github.com/Return-To-The-Roots/s25client/blob/master/src/gameTypes/AnimalTypes.h        
+--> https://github.com/Return-To-The-Roots/s25client/blob/master/libs/s25main/gameTypes/AnimalTypes.h        
 SPEC_POLARBEAR  
 SPEC_RABBITWHITE  
 SPEC_RABBITGREY  
