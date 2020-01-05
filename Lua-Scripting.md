@@ -160,8 +160,12 @@ Reference: https://github.com/Return-To-The-Roots/s25client/blob/master/src/lua/
 Get the player with the given index (0-based) -> `ServerPlayer`
 
 **rttr:SetAddon(addonId, value)**  
-Change an addon
-
+Change setting of an addon. The addonId is the internal AddonID (see [const_addons.h](https://github.com/Return-To-The-Roots/s25client/blob/master/libs/s25main/addons/const_addons.h#L50)) with prefix ADDON_.   
+```lua
+rttr:SetAddon(ADDON_FRONTIER_DISTANCE_REACHABLE, true)
+```   
+For addons which can be enabled / disabled simply use true or false, for addons with different settings, add the number according to your setting.   
+   
 **rttr:ResetAddons()**   
 Set all addons to S2 defaults
 
