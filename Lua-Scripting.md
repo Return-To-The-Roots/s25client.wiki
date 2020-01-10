@@ -288,7 +288,7 @@ Notes:
 3. The current implementation uses the crossing-count method described [here](http://geomalgorithms.com/a03-_inclusion.html). But it assumes a rectangle grid, so every 2nd row is shifted by half a triangle for the means of the algorithm.
 
 **IsInRestrictedArea(x, y)**   
-Return true if (x,y) is in the restricted area
+Return true if (x,y) is in the restricted area. Restricted means, building is allowed. The SetRestrictedArea function defines where you may build buildings and not where you are not allowed to.   
 
 **ClearResources()**   
 Remove all wares and workers from all warehouses
