@@ -280,12 +280,12 @@ _Not saved in savegame!_
 _Not saved in savegame!_
 
 **SetRestrictedArea(x1,y1, ...)**  
-Restrict the area a player may have territory in. If called without any x/y-values, the restrictions are lifted. Otherwise, the coordinates specify one or multiple polygons the player may have territory in (replacing older restrictions). A polygon inside a polygon will create a hole in it. To specify multiple polygons, start with a 0,0-pair followed by the first polygon, another 0,0-pair, the second polygon etc. and a final 0,0-pair at the end. For multiple polygons, each polygons first point has to be repeated at the end of it.  
+Restrict the area a player may have territory in. If called without any x/y-values (e.g. `rttr:GetPlayer(1):SetRestrictedArea()`) , the restrictions are lifted. Otherwise, the coordinates specify one or multiple polygons the player may have territory in (replacing older restrictions). A polygon inside a polygon will create a hole in it. To specify multiple polygons, start with a 0,0-pair followed by the first polygon, another 0,0-pair, the second polygon etc. and a final 0,0-pair at the end. For multiple polygons, each polygons first point has to be repeated at the end of it.  
 Notes:
 
 1. It is unspecified whether a point on the boundary of a polygon is inside or outside of it. However if they are inside a polygon, then they are outside of a contained or containing polygon. This allows creation of mutual exclusive areas like allowing an area only for a player and disallowing this area for another player.
 2. RTTR/S2 uses a triangle-based grid. This may cause surprises when using this function as you cannot easily describe a "real" rectangle. Generally consider the border area as a "maybe" unless you tested it exactly.
-3. The current implementation uses the crossing-count method described [here](http://geomalgorithms.com/a03-_inclusion.html). But it assumes a rectangle grid, so every 2nd row is shifted by half a triangle for the means of the algorithm.
+3. The current implementation uses the crossing-count method described [here](http://geomalgorithms.com/a03-_inclusion.html). But it assumes a rectangle grid, so every 2nd row is shifted by half a triangle for the means of the algorithm.   
 
 **IsInRestrictedArea(x, y)**   
 Return true if (x,y) is in the restricted area. Restricted means, building is allowed. The SetRestrictedArea function defines where you may build buildings and not where you are not allowed to.   
