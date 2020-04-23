@@ -53,8 +53,34 @@ When setting up the server, make sure that the correct Server-Port (Default 3665
    
 ### Connect
 Select any server you want to connect to and hit the Connect button. If the game is running or full, you won't be able to join. If the server you are trying to join is password protected, you are asked to enter it.   
-# Portforwarding   
-PH   
+   
+
+# Port forwarding   
+This is what most likely prevents you from hosting a game. For more information about what Port forwarding is you may read the [Wikipedia](https://en.wikipedia.org/wiki/Port_forwarding) or any other website. This is **not** RttR specific.   
+   
+**You need to forward Port 3665 (Default) TCP.**
+   
+Depending on your router the actions needed in order to forward a port are different. Sadly we can not provide detailed information on "how do I forward a port" for your specific router. Luckily the internet is a good source for guides and manuals on forwarding a port using your hardware. Simply search for "Port forwarding <YourRouter>" and I'm pretty sure you will find what you need.   
+I will try to collect links on most routers used here.
+* [Fritzbox](https://avm.de/service/fritzbox/fritzbox-7590/wissensdatenbank/publication/show/893_Statische-Portfreigaben-einrichten/) (German Manual)
+   
+### Testing your forwarding
+There are several webservices which can test your ports. Do the following:
+1. Host a game in RttR ([Direct IP](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-host-a-game#direct-ip) or [Internet Lobby](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-host-a-game#internet-lobby))
+2. Visit any Webservice (e.g. https://www.yougetsignal.com/tools/open-ports/)
+3. Enter the port you opened (Default 3665)
+4. Hit Check
+   
+![](https://i.imgur.com/7mfTmoA.png)   
+This is what it should look like.   
+   
+![](https://i.imgur.com/Zsz38MP.png)  
+If you see this, your port is not open and clients wont be (likely) able to join. This can be caused by:
+* You are currently not hosting a game
+* You entered the wrong port when checking
+* You entered the wrong port when forwarding
+* You forwarded for the wrong machine
+* Your [Firewall](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-host-a-game#firewall)   is blocking
    
 # Firewall
 PH
