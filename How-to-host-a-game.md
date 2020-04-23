@@ -45,8 +45,14 @@ When setting up the server, make sure that the correct Server-Port (Default 3665
 Select any server you want to connect to and hit the Connect button. If the game is running or full, you won't be able to join. If the server you are trying to join is password protected, you are asked to enter it.   
    
 # Network/LAN   
-PH   
+When you are in the same Network as your friends you can use the Network/LAN feature. This allows you to quickly host and find games in your network without needing an internet connection or a board account.
    
+### Add Server   
+![](https://i.imgur.com/WIquQQC.png)   
+When setting up the server, make sure that the correct Server-Port (Default 3665) is used.  
+   
+### Connect
+Select any server you want to connect to and hit the Connect button. If the game is running or full, you won't be able to join. If the server you are trying to join is password protected, you are asked to enter it.   
 # Portforwarding   
 PH   
    
