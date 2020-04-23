@@ -2,6 +2,7 @@
 ## Content  
 ### Guides  
 [How to install](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-install-RttR)  
+[How to host](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-host-a-game)   
 [How to report bugs](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-Bugreport)   
 [How to translate the game](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-translate-the-game)   
 [How to edit fonts](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-edit-fonts)   
