@@ -1,4 +1,6 @@
 # Welcome to the Return To The Roots wiki!
+Are you interested in helping? Are you searching for opponents? Do you have a question?   
+**Feel free to join our [Discord Server](https://discord.gg/kyTQsSx)!**
 ## Content  
 ### Guides  
 [How to install](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-install-RttR)  
