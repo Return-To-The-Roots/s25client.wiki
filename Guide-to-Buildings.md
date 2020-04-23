@@ -104,7 +104,7 @@ If iron is a requested resource, coal is very much so. You can’t process gold 
 In case you run low on granite deposits available on field, a granite mine may be your savior.  
   
 # Castles  
-![](http://picload.org/image/iwcgppc/castles.png)  
+![](https://settlers2.net/guide/castles.png)  
 The biggest buildings available, castles need and consume a lot of space. It also takes a fair amount of time to construct these buildings.  
 ## Farm (Farmer / Scythe)  
 ![](http://settlers2.net/guide/castle/farm.png)  
