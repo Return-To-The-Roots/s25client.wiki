@@ -1,6 +1,11 @@
 # How to host a game
 ## Content
-
+[Introduction (Read first)](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-host-a-game#introduction-read-this-one)   
+[Direct IP](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-host-a-game#direct-ip)   
+[Internet Lobby](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-host-a-game#internet-lobby)   
+[Network/LAN](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-host-a-game#networklan)   
+[Portforwarding](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-host-a-game#portforwarding)   
+[Firewall](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-host-a-game#firewall)   
 
 ## Introduction (Read this one)  
 Hosting a game as fairly easy as the RttR-Client has a built in Server. There are three options for hosting a game:   
