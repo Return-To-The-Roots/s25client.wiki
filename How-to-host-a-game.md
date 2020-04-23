@@ -2,7 +2,7 @@
 ## Content
 
 
-## Introduction   
+## Introduction (Read this one)  
 Hosting a game as fairly easy as the RttR-Client has a built in Server. There are two options for hosting a game:   
 * [Direct IP](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-host-a-game#direct-ip)
 * [Internet Lobby](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-host-a-game#internet-lobby)
