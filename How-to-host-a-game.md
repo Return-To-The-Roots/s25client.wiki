@@ -64,6 +64,7 @@ Depending on your router the actions needed in order to forward a port are diffe
 I will try to collect links on most routers used here.
 * [Fritzbox](https://avm.de/service/fritzbox/fritzbox-7590/wissensdatenbank/publication/show/893_Statische-Portfreigaben-einrichten/) (German)
 * [Zyxel](https://forum.utorrent.cz/viewtopic.php?t=2848&sid=05d6ee2d020e58989941458124a654f5) (Czech, turn on SIP and ALG)
+* [ZTE](https://portforward.com/zte/mf286/) (English)
    
 ### Testing your forwarding
 There are several webservices which can test your ports. Do the following:
