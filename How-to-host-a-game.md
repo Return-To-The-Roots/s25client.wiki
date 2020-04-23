@@ -83,4 +83,4 @@ If you see this, your port is not open and clients wont be (likely) able to join
 * Your [Firewall](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-host-a-game#firewall)   is blocking
    
 # Firewall
-PH
+This is also something that most likely prevents you from hosting or joining a game. Depending on your firewall (either your OS or your security software) you have to allow either RttR or port 3665.
