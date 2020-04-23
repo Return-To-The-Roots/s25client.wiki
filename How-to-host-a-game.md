@@ -13,10 +13,18 @@ Event if the Internet Lobby is currently unreachable, you can always host Direct
    
 **Create Game**   
 ![](https://i.imgur.com/WIquQQC.png)   
-When setting up the server, make sure that the correct Server-Port (Default 3665) is used.   
+When setting up the server, make sure that the correct Server-Port (Default 3665) is used.  
    
 **Join Game**   
 ![](https://i.imgur.com/DFiqnsv.png)   
 When connecting to a game, make sure you entered the correct IP Address of Host and Server-Port. Both are provided by the hosting player.
 
 ### Internet Lobby   
+The Internet Lobby allows clients to find and connect to your game fast. You also don't need to know your external IP Address. You need a valid board account at https://www.siedler25.org/ to connect to the lobby. The Username and Password are the same as your board account.   
+   
+**Add Server**   
+![](https://i.imgur.com/WIquQQC.png)   
+When setting up the server, make sure that the correct Server-Port (Default 3665) is used.  
+   
+**Connect**
+Select any server you want to connect to and hit the Connect button. If the game is running or full, you won't be able to join. If the server you are trying to join is password protected, you are asked to enter it.
