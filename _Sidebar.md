@@ -1,3 +1,4 @@
+**[Discord](https://discord.gg/kyTQsSx)**
 ### Guides  
 [How to install](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-install-RttR)  
 [How to host](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-host-a-game)   
