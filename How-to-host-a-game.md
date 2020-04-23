@@ -7,7 +7,18 @@ Hosting a game as fairly easy as the RttR-Client has a built in Server. There ar
 * [Direct IP](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-host-a-game#direct-ip)
 * [Internet Lobby](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-host-a-game#internet-lobby)
 * Network/LAN
-
+   
+In most cases using the [Internet Lobby](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-host-a-game#internet-lobby) is the best choice. However, if the Internet Lobby is currently unreachable or you/your friends don't have/want a board account, you can always use [Direct IP](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-host-a-game#direct-ip). When in the same Network/LAN you should go with that option.   
+   
+If you are the host, you have to make sure that:
+* The port you used is forwarded
+* Your firewall isn't blocking
+   
+If you are a client, you have to make sure that:
+* Your firewall isn't blocking
+   
+Still problems hosting or joining a game? Feel free to ask on [Discord](https://discord.gg/kyTQsSx)   
+   
 ### Direct IP
 Event if the Internet Lobby is currently unreachable, you can always host Direct IP games. This means that you have to tell everybody who wants to join your external IP. If you have no idea how to find your IP, there are several pages which can tell you (e.g. https://www.whatsmyip.org/)   
    
@@ -27,4 +38,7 @@ The Internet Lobby allows clients to find and connect to your game fast. You als
 When setting up the server, make sure that the correct Server-Port (Default 3665) is used.  
    
 **Connect**
-Select any server you want to connect to and hit the Connect button. If the game is running or full, you won't be able to join. If the server you are trying to join is password protected, you are asked to enter it.
+Select any server you want to connect to and hit the Connect button. If the game is running or full, you won't be able to join. If the server you are trying to join is password protected, you are asked to enter it.   
+   
+### Network/LAN   
+PH   
