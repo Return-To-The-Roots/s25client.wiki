@@ -63,7 +63,7 @@ This is what most likely prevents you from hosting a game. For more information 
 Depending on your router the actions needed in order to forward a port are different. Sadly we can not provide detailed information on "how do I forward a port" for your specific router. Luckily the internet is a good source for guides and manuals on forwarding a port using your hardware. Simply search for "Port forwarding <YourRouter>" and I'm pretty sure you will find what you need.   
 I will try to collect links on most routers used here.
 * [Fritzbox](https://avm.de/service/fritzbox/fritzbox-7590/wissensdatenbank/publication/show/893_Statische-Portfreigaben-einrichten/) (German)
-* [Zyxel](https://forum.utorrent.cz/viewtopic.php?t=2848&sid=05d6ee2d020e58989941458124a654f5) (Czech)
+* [Zyxel](https://forum.utorrent.cz/viewtopic.php?t=2848&sid=05d6ee2d020e58989941458124a654f5) (Czech, turn on SIP and ALG)
    
 ### Testing your forwarding
 There are several webservices which can test your ports. Do the following:
