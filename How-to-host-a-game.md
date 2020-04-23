@@ -3,18 +3,18 @@
 
 
 ## Introduction (Read this one)  
-Hosting a game as fairly easy as the RttR-Client has a built in Server. There are two options for hosting a game:   
+Hosting a game as fairly easy as the RttR-Client has a built in Server. There are three options for hosting a game:   
 * [Direct IP](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-host-a-game#direct-ip)
 * [Internet Lobby](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-host-a-game#internet-lobby)
 * Network/LAN
    
 In most cases using the [Internet Lobby](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-host-a-game#internet-lobby) is the best choice. However, if the Internet Lobby is currently unreachable or you/your friends don't have/want a board account, you can always use [Direct IP](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-host-a-game#direct-ip). When in the same Network/LAN you should go with that option.   
    
-If you are the host, you have to make sure that:
+**If you are the host, you have to make sure that:**
 * The port you used is forwarded
 * Your firewall isn't blocking
    
-If you are a client, you have to make sure that:
+**If you are a client, you have to make sure that:**
 * Your firewall isn't blocking
    
 Still problems hosting or joining a game? Feel free to ask on [Discord](https://discord.gg/kyTQsSx)   
@@ -42,3 +42,9 @@ Select any server you want to connect to and hit the Connect button. If the game
    
 ### Network/LAN   
 PH   
+   
+### Portforwarding   
+PH   
+   
+### Firewall
+PH
