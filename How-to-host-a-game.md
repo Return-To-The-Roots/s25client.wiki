@@ -3,7 +3,7 @@
 [Direct IP](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-host-a-game#direct-ip)   
 [Internet Lobby](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-host-a-game#internet-lobby)   
 [Network/LAN](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-host-a-game#networklan)   
-[Portforwarding](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-host-a-game#portforwarding)   
+[Port forwarding](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-host-a-game#port-forwarding)   
 [Firewall](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-host-a-game#firewall)   
 
 # Introduction (Read this one)  
