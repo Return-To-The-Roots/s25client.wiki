@@ -118,8 +118,9 @@ Meat. Just give grain and water and the pigs are happy.
 ![](http://settlers2.net/guide/castle/donkeybreeder.png)  
 Donkeys are the extra transport you often want to have. They double the rate of flag-to-flag transportation, being very important for your core routes.  
 ## Charburner (Charburner / Shovel)  
-![](https://picload.org/image/rroodcol/newcharburner.png)  
+![](https://i.imgur.com/10E7roP.png)  
 The charburner works nearly like the farmer but instead of grain fields he builds some piles which he lits then. After a while the pile stops smoking and the charburner will get some coal by dismantling the pile.  
+**NOTE!** This is an addon building, you need to enable it in RttR!     
 **NOTE!** The charburner needs more space for a pile than the farmer for a field!  
 **NOTE!** The charburner is less effective than a mine (by given time and food amount)  
 ## Harbor  
