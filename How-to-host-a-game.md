@@ -58,7 +58,7 @@ Select any server you want to connect to and hit the Connect button. If the game
 # Port forwarding   
 This is what most likely prevents you from hosting a game. For more information about what Port forwarding is you may read the [Wikipedia](https://en.wikipedia.org/wiki/Port_forwarding) or any other website. This is **not** RttR specific.   
    
-**You need to forward Port 3665 (Default) TCP.**
+**You should forward Port 3665 (Default, you can use any other) TCP.**
    
 Depending on your router the actions needed in order to forward a port are different. Sadly we can not provide detailed information on "how do I forward a port" for your specific router. Luckily the internet is a good source for guides and manuals on forwarding a port using your hardware. Simply search for "Port forwarding <YourRouter>" and I'm pretty sure you will find what you need.   
 I will try to collect links on most routers used here.
