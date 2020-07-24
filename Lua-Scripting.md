@@ -369,8 +369,6 @@ The following methods are available. Remember that this is a FIFO structure, hen
 **true/false PopBool()**   
 **string PopString()**
 
-## Test and such
-
 ## GD_*:  
 --> https://github.com/Return-To-The-Roots/s25client/blob/master/src/gameTypes/GoodTypes.h   
 GD_BEER  
