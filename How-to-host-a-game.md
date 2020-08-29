@@ -15,7 +15,7 @@ Hosting a game as fairly easy as the RttR-Client has a built in Server. There ar
 In most cases using the [Internet Lobby](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-host-a-game#internet-lobby) is the best choice. However, if the Internet Lobby is currently unreachable or you/your friends don't have/want a board account, you can always use [Direct IP](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-host-a-game#direct-ip). When in the same [Network/LAN](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-host-a-game#networklan) you should go with that option.   
    
 **If you are the host, you have to make sure that:**
-* The [port you used is forwarded](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-host-a-game#portforwarding) (Not required when using [Network/LAN](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-host-a-game#networklan))
+* The [port you used is forwarded](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-host-a-game#port-forwarding) (Not required when using [Network/LAN](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-host-a-game#networklan))
 * Your [firewall](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-host-a-game#firewall) isn't blocking
    
 **If you are a client, you have to make sure that:**
