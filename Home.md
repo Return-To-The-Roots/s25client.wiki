@@ -2,6 +2,8 @@
 Are you interested in helping? Are you searching for opponents? Do you have a question?   
 **Feel free to join our [Discord Server](https://discord.gg/kyTQsSx)!**
 ## Content  
+Please refer the following documentation as it will be updated!
+[Documentation](https://github.com/Return-To-The-Roots/s25client/tree/master/doc/lua)
 ### Guides  
 [How to install](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-install-RttR)  
 [How to host](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-host-a-game)   
