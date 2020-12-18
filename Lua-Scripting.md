@@ -1,4 +1,6 @@
 # Content:  
+Please refer the following documentation as it will be updated!
+[Documentation](https://github.com/Return-To-The-Roots/s25client/tree/master/doc/lua)
 [Information](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#information)  
 [Events](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#events)  
 [Functions](https://github.com/Return-To-The-Roots/s25client/wiki/Lua-Scripting#base-functions-callable-in-settings-and-game)  
