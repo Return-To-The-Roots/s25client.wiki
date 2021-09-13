@@ -141,7 +141,7 @@ rttr:RegisterTranslations(
         World   = 'Hallo Welt',
         Message = 'Hab einen schönen Tag'
     }
-}
+})
 ```
 In order to retrieve the Value, you simply use the following call:
 ```lua
