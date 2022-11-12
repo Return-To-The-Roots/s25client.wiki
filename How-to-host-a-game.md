@@ -36,7 +36,6 @@ When setting up the server, make sure that the correct Server-Port (Default 3665
 When connecting to a game, make sure you entered the correct IP Address of Host and Server-Port. Both are provided by the hosting player.
 
 # Internet Lobby   
-**IMPORTANT: We do not host your games. Seeing a game in the list doesn't mean you can connect at all. You need to forward a port, which is not possible for everybody! If you have problems hosting, either ask via [Discord](https://discord.gg/kyTQsSx) or try [VPN Tools](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-host-a-game#zero-tier-one)!**   
 The Internet Lobby allows clients to find and connect to your game fast. You also don't need to know your external IP Address. You need a valid board account at https://www.siedler25.org/ to connect to the lobby. The Username and Password are the same as your board account.   
    
 ### Add Server   
@@ -45,6 +44,8 @@ When setting up the server, make sure that the correct Server-Port (Default 3665
    
 ### Connect
 Select any server you want to connect to and hit the Connect button. If the game is running or full, you won't be able to join. If the server you are trying to join is password protected, you are asked to enter it.   
+   
+**IMPORTANT: We do not host your games. Seeing a game in the list doesn't mean you can connect at all. You need to [forward a port](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-host-a-game#port-forwarding), which is not possible for everybody! If you have problems hosting, either ask via [Discord](https://discord.gg/kyTQsSx) or try [VPN Tools](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-host-a-game#zero-tier-one)!**   
    
 # Network/LAN   
 When you are in the same Network as your friends you can use the Network/LAN feature. This allows you to quickly host and find games in your network without needing an internet connection or a board account.
