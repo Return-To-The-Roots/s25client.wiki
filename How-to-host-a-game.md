@@ -35,6 +35,8 @@ When setting up the server, make sure that the correct Server-Port (Default 3665
 When connecting to a game, make sure you entered the correct IP Address of Host and Server-Port. Both are provided by the hosting player.
 
 # Internet Lobby   
+**IMPORTANT **   
+**We do not host your games. Seeing a game in the list doesn't mean you can connect at all. You need to forward a port, which is not possible for everybody! If you have problems hosting, either ask via Discord or try TODO Link!**   
 The Internet Lobby allows clients to find and connect to your game fast. You also don't need to know your external IP Address. You need a valid board account at https://www.siedler25.org/ to connect to the lobby. The Username and Password are the same as your board account.   
    
 ### Add Server   
