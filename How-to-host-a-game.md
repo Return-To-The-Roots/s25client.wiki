@@ -110,7 +110,7 @@ Enter either your own ID or use this: ```632ea29085c7fee5```
 **Important: Everbody needs to be in the same network in order to play together!**    
    
 ### Step 4: Playing together   
-You can now play using [Direct IP](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-host-a-game#direct-ip). Everbody needs to know the hosts' adress. To find that adress, you have to right click on the Zero Tier One app icon (see [Step 2]/https://github.com/Return-To-The-Roots/s25client/wiki/How-to-host-a-game#step-2-launch-zero-tier-one)) and select the corresponding network and hover over _Managed Adresses_:   
+You can now play using [Direct IP](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-host-a-game#direct-ip). Everbody needs to know the hosts' adress. To find that adress, you have to right click on the Zero Tier One app icon (see [Step 2](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-host-a-game#step-2-launch-zero-tier-one)) and select the corresponding network and hover over _Managed Adresses_:   
 ![grafik](https://user-images.githubusercontent.com/1276342/201466764-9ad1133e-d285-447b-a06d-714c2b65ad68.png)
    
 ### Important Notes   
