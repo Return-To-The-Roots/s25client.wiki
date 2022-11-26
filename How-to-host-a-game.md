@@ -5,7 +5,7 @@
 [Network/LAN](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-host-a-game#networklan)   
 [Port forwarding](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-host-a-game#port-forwarding)   
 [Firewall](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-host-a-game#firewall)   
-[VPN Tools](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-host-a-game#zero-tier-one)   
+[VPN Tools](https://github.com/Return-To-The-Roots/s25client/wiki/How-to-host-a-game#vpn-tools)   
 
 # Introduction (Read this one)  
 Hosting a game as fairly easy as the RttR-Client has a built in Server. There are three options for hosting a game:   
