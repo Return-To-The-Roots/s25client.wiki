@@ -4,16 +4,16 @@
 Zunächst benötigt man folgende Pakete
       (ggf über Paketmanager/per Hand installieren)
 
-      libsndfile libsamplerate libsdl1.2 libsdl-mixer1.2 timidity
+      libsndfile libsamplerate libsdl2-2.0-0 libsdl2-mixer-2.0-0 timidity
 
-      Weiterhin sollte man sicherstellen, dass DirectRendering funktioniert:
+Weiterhin sollte man sicherstellen, dass DirectRendering funktioniert:
 
       glxinfo | grep direct
 
-      Wenn die Ausgabe "direct rendering: Yes" kommt, ist alles in Ordnung,
-      ansonsten kann es sein, dass man eine miese Spielperformance hat.
+Wenn die Ausgabe "direct rendering: Yes" kommt, ist alles in Ordnung,
+ansonsten kann es sein, dass man eine miese Spielperformance hat.
 
-      Die eigentliche Installation:
+Die eigentliche Installation:
 
       z.B. nach /opt/s25rttr entpacken:
 
@@ -21,16 +21,20 @@ Zunächst benötigt man folgende Pakete
       cd /opt/s25rttr
       tar -jxvf s25rttr_???.tar.bz2
 
-      Nun muss man entweder nur noch die original "Siedler 2"-Installation nach
+Nun muss man entweder nur noch die original "Siedler 2"-Installation nach `/opt/s25rttr/share/s25rttr/S2`
+kopieren, oder einen Symlink dorthin anlegen.   
+In case you are mounting the ISO you may need to make sure the case is preserved, e.g. via
+`sudo mount -o map=off,ro siedler_2_gold.iso /mnt`
 
-      /opt/s25rttr/share/s25rttr/S2
 
-      kopieren, oder einen Symlink dorthin anlegen.
-
-      Starten kann man das ganze dann mit
+Starten kann man das ganze dann mit
 
       /opt/s25rttr/bin/rttr.sh  
+
 ### Debian/Ubuntu
-apt-get install libsndfile1 libsamplerate0 libsdl1.2debian libsdl-mixer1.2  
-# Mac  
+
+      apt-get install libsndfile1 libsamplerate0 libsdl2.0-0 libsdl2-mixer-2.0-0  
+
+# Mac
+
 [Video Tutorial](https://www.youtube.com/watch?v=WXqYAc-ph04&index=1&list=PLB59CA3B7DBDABA68)  
