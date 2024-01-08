@@ -92,7 +92,7 @@ If you see this, your port is not open and clients wont be (likely) able to join
 This is also something that most likely prevents you from hosting or joining a game. Depending on your firewall (either your OS or your security software) you have to allow either RttR or port 3665. You can also use any other port but have to tell every connecting client which port they should use.
    
 # VPN Tools
-Sometimes it is not possible to forward a port correctly. There are various tools for creating a virtual network, for example [Hamachi](https://www.vpn.net/), [Gameranger](https://www.gameranger.com/) or [Zero Tier One](https://www.zerotier.com). We can not provide suche tool. Following there is a description on how to play using Zero Tier One, this is just a personal preference.   
+Sometimes it is not possible to forward a port correctly. There are various tools for creating a virtual network, for example [Hamachi](https://www.vpn.net/), [Gameranger](https://www.gameranger.com/) or [Zero Tier One](https://www.zerotier.com). We can not provide such tool. Following there is a description on how to play using [Zero Tier One](https://www.zerotier.com), this is just a personal preference.   
    
 ## Zero Tier One
 ### Step 1: Download and Installation
