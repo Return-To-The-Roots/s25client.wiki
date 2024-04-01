@@ -58,10 +58,10 @@ Keep this building close to a mill or a storehouse. Distance to the mines should
 ## Iron smelter (Iron founder / Crucible)  
 ![](http://settlers2.net/guide/house/ironsmelter.png)  
 This building processes iron ore to iron. A recommended amount of iron smelters is the amount of metalworks and armories combined.  
-## Metalworks (Metalworker / Hammer)  
+## Metalworks (Metalworker / Tongs)  
 ![](http://settlers2.net/guide/house/metalworks.png)  
 Metalworks produces the tools you need to have more specialist workers. Often having just one is enough. You may also wish to set transporting priorities so that metalworker has stuff to do: normally armory is prioritized over metalworks.  
-## Armory (Armorer / Tongs)  
+## Armory (Armorer / Hammer)  
 ![](http://settlers2.net/guide/house/armory.png)  
 Armorer builds more swords and shields for your new soldiers.  
 ## Mint (Minter / Crucible)  
