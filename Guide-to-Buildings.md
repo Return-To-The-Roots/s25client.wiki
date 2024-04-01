@@ -80,10 +80,10 @@ Make sure all your shields, swords and beer end up in the same place. You can di
 Having more places to store your goods and inhabitants is important for one core reason: transportation times. When doing fine in the game you will eventually have more production than you have consumption, which means everything is transported to the closest storehouse. Likewise, when starting a new construction project it is better to get the materials from a nearby storehouse than from your headquarters that may be over half a map away!  
 ## Watchtower (6 soldiers / Gold coin to upgrade)  
 ![](http://settlers2.net/guide/house/watchtower.png)  
-A good place to train your soldiers as well a fair amount of protection, watchtower is a good building to build whenever building a fortress may be too costly or there is no space available. In some tactical situatations when you have the building speed advantage you may be able to crush enemy buildings under construction simply with the good radius of border expansion the watchtower provides. A watchtower builds almost as fast as a guardhouse, yet much slower than a barracks.  
+A good place to train your soldiers as well as fair amount of protection, watchtower is a good building to build whenever building a fortress may be too costly or there is no space available. In some tactical situations when you have the building speed advantage you may be able to crush enemy buildings under construction simply with the good radius of border expansion the watchtower provides. A watchtower builds almost as fast as a guardhouse, yet much slower than a barracks.  
 ## Catapult (Worker)  
 ![](http://settlers2.net/guide/house/catapult.png)  
-The ultimate defensive weapon, a catapult takes aim and attempts to kill enemy soldiers and military buildings consuming stone in the process. A catapult is not the fairest structures in the game. When placing a catapult one has to carefully consider which buildings the enemy is likely to attack first in case of an invasion. Also, multiple catapults at good distances of each other will make enemy’s life very difficult.  
+The ultimate defensive weapon, a catapult takes aim and attempts to kill enemy soldiers and military buildings consuming stone in the process. A catapult is not the most balanced structure in the game. When placing a catapult one has to carefully consider which buildings the enemy is likely to attack first in case of an invasion. Also, multiple catapults at good distances of each other will make enemy’s life very difficult.  
   
 It is possible to avoid losing soldiers to catapults simply by destroying an occupied military building. At that point it is even ideal to wait for a catapult to shoot, as this will consume enemy stone for nothing.  
   
@@ -126,7 +126,7 @@ The charburner works nearly like the farmer but instead of grain fields he build
 ## Harbor  
 ![](http://settlers2.net/guide/castle/harbor.png)  
 Ships can only be loaded and unloaded in a harbor. Expeditions and exploration expeditions can also be prepared here.  
-This building acts like a headquarters as it also pushs borders and has the ability to store a reserve and use soldiers for defense.
+This building acts like a headquarters as it also pushes borders and has the ability to store a reserve and use soldiers for defense.
 ## Fortress (9 soldiers / Gold coin for upgrades)  
 ![](http://settlers2.net/guide/castle/fortress.png)  
-The mightiest of the might and hardest to conquer, fortress is the ultimate structure in which to train your soldiers. For this reason it is also the most construction materials consuming and longest building structure in the game. Gold coins are hardly wasted in a fortress as at best four soldiers upgrade with just one coin! A perfectionist can make optimal usage of a fortress and after few initial coins will always gain the best upgrade value for each gold coin.  
+The mightiest of the mighty and hardest to conquer, fortress is the ultimate structure in which to train your soldiers. For this reason it is also the most construction materials consuming and longest building structure in the game. Gold coins are hardly wasted in a fortress as at best four soldiers upgrade with just one coin! A perfectionist can make optimal usage of a fortress and after few initial coins will always gain the best upgrade value for each gold coin.  
