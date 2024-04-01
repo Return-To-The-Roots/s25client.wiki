@@ -33,7 +33,7 @@ Two soldiers provide a minimal protection against enemy invasion. However barrac
 A step up from barracks, a guardhouse takes much longer to build and requires three stones in addition to the two sets of boards. However the building only houses three soldiers, and since a watchtower only requires one boards and one stone more you may consider carefully which building to build.  
 ## Lookout tower (Scout / Bow)  
 ![](http://settlers2.net/guide/hut/lookouttower.png)  
-Provides intelligence and warnings on enemy activities, making more area visible around your borders. This building may be very useful in situatations where you know your enemy is more powerful than you as you can use a forester to block the enemy’s way while lookout tower reports of any enemy activity that still may come through, giving you extra time to think what to do.  
+Provides intelligence and warnings on enemy activities, making more area visible around your borders. This building may be very useful in situations where you know your enemy is more powerful than you as you can use a forester to block the enemy’s way while lookout tower reports of any enemy activity that still may come through, giving you extra time to think what to do.  
 ## Well (Worker)  
 ![](http://settlers2.net/guide/hut/well.png)  
 You can find water almost everywhere on most maps. A geologist will bother you with found water up to the point you are utterly bored to see the message in the post office window.  
@@ -54,7 +54,7 @@ There is nothing spectacularly special about this building. Just make sure it is
 A good amount of mills is the number of bakeries.  
 ## Bakery (Baker / Rolling pin)  
 ![](http://settlers2.net/guide/house/bakery.png)  
-Keep this building close to a mill or a storehouse. Distance to the mines shouldn’t be to big either to keep the transportation of bread efficient.  
+Keep this building close to a mill or a storehouse. Distance to the mines shouldn’t be too big either to keep the transportation of bread efficient.  
 ## Iron smelter (Iron founder / Crucible)  
 ![](http://settlers2.net/guide/house/ironsmelter.png)  
 This building processes iron ore to iron. A recommended amount of iron smelters is the amount of metalworks and armories combined.  
@@ -74,7 +74,7 @@ Shipwright builds your boats and ships. Most often you don’t really need boats
 ![](http://settlers2.net/guide/house/brewery.png)  
 Beer. Soldiers need beer. But only when recruited. Nobody wants to die voluntarily, but once they have your name on the paper you only live, and die, to serve your home nation.  
   
-Make sure all your shields, swords and beer and up in the same place. You can disallow any storehouse you wish to receive any further item and people of your choice.  
+Make sure all your shields, swords and beer end up in the same place. You can disallow any storehouse you wish to receive any further item and people of your choice. You can use the "collect all" feature, to collect all three wares in one storehouse.   
 ## Storehouse  
 ![](http://settlers2.net/guide/house/storehouse.png)  
 Having more places to store your goods and inhabitants is important for one core reason: transportation times. When doing fine in the game you will eventually have more production than you have consumption, which means everything is transported to the closest storehouse. Likewise, when starting a new construction project it is better to get the materials from a nearby storehouse than from your headquarters that may be over half a map away!  
