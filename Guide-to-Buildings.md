@@ -30,7 +30,7 @@ Two soldiers provide a minimal protection against enemy invasion. However barrac
 **NOTE!** Barracks is the least efficient building to upgrade your soldiers. Carefully consider whether you wish to allow Gold coins to be spent in your barracks and guardhouses! It is possible to disallow this.   
 ## Guardhouse (3 soldiers / Gold coin to upgrade)  
 ![](http://settlers2.net/guide/hut/guardhouse.png)  
-A step up from barracks, a guardhouse takes much longer to build and requires three stones in addition to the three sets of boards. However the building only houses three soldiers, and since a watchtower only requires one boards and one stone more you may consider carefully which building to build.  
+A step up from barracks, a guardhouse takes much longer to build and requires three stones in addition to the two sets of boards. However the building only houses three soldiers, and since a watchtower only requires one boards and one stone more you may consider carefully which building to build.  
 ## Lookout tower (Scout / Bow)  
 ![](http://settlers2.net/guide/hut/lookouttower.png)  
 Provides intelligence and warnings on enemy activities, making more area visible around your borders. This building may be very useful in situatations where you know your enemy is more powerful than you as you can use a forester to block the enemy’s way while lookout tower reports of any enemy activity that still may come through, giving you extra time to think what to do.  
