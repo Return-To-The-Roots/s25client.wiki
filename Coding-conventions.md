@@ -1,7 +1,9 @@
-# Compilation
+# Compilation/Formatting
 
 - Read the README.md in the repository root for instructions on how to compile on Linux, Windows/Visual Studio, ...
 - Compilation **MUST** finish without any warnings
+- Formatting uses clang-format-10 and can be automatically done via `make clangFormat`
+- `clang-tidy` is used for further static analysis, `tools/runClangTidy.sh` can be used to run it manually with a configured build tree
 
 # Testing / Bug fixing
 
